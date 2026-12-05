@@ -1,4 +1,4 @@
-import json,re,pathlib,urllib.request,urllib.parse,io,time,concurrent.futures,unicodedata
+import hashlib,json,re,pathlib,urllib.request,urllib.parse,io,time,concurrent.futures,unicodedata
 from PIL import Image
 root=pathlib.Path(".")
 catalog=json.loads((root/"poster-catalog.json").read_text())
@@ -42,11 +42,6 @@ def candidates(k,t,y,typ):
                 if norm(x.get("trackName"))==norm(t) and abs(int(x.get("releaseDate","0000")[:4])-y)<=1:
                     yield x.get("artworkUrl100","").replace("100x100bb","600x600bb"),"Apple iTunes"
         except Exception:pass
-    if k in catalog.get("wikipedia",{}):
-        try:
-            j=api("https://en.wikipedia.org/w/api.php",{"action":"query","titles":catalog["wikipedia"][k],"redirects":1,"prop":"pageimages","piprop":"thumbnail","pilicense":"any","pithumbsize":500,"format":"json"})
-            p=next(iter(j["query"]["pages"].values()));yield p.get("thumbnail",{}).get("source"),"Wikipedia"
-        except Exception:pass
     # Wikidata matches film title and publication year; artwork must be a portrait.
     if typ!="Series":
         try:
@@ -54,16 +49,6 @@ def candidates(k,t,y,typ):
             j=api("https://query.wikidata.org/sparql",{"query":query,"format":"json"})
             for row in j.get("results",{}).get("bindings",[]):
                 yield row["image"]["value"].replace("http://","https://",1),"Wikidata"
-        except Exception:pass
-        try:
-            pages=[t+" ("+str(y)+" film)",t+" (film)",t]
-            if k in catalog.get("wikipedia",{}):pages.insert(0,catalog["wikipedia"][k])
-            for title in dict.fromkeys(pages):
-                j=api("https://en.wikipedia.org/w/api.php",{"action":"query","titles":title,"redirects":1,"prop":"pageimages|extracts","exintro":1,"explaintext":1,"piprop":"thumbnail","pilicense":"any","pithumbsize":500,"format":"json"})
-                p=next(iter(j["query"]["pages"].values()))
-                intro=p.get("extract","")
-                if str(y) not in intro or not re.search(r'\b(film|movie)\b',intro,re.I):continue
-                yield p.get("thumbnail",{}).get("source"),"Wikipedia"
         except Exception:pass
     if typ!="Movies":
         aliases={"Father Brown (1974)":"Father Brown","Bizarre Foods With Andrew Zimmern":"Bizarre Foods with Andrew Zimmern","America's Test Kitchen":"America's Test Kitchen","Anthony Bourdain: A Cook's Tour":"A Cook's Tour"}
@@ -93,12 +78,21 @@ def work(item):
     for u,source in candidates(k,t,y,typ):
         if not u or not u.startswith("https://"):continue
         try:
-            im=Image.open(io.BytesIO(get(u)))
-            if im.width<100 or not 1.3<=im.height/im.width<=2.1:continue
-            im=im.convert("RGB");im.thumbnail((500,750))
-            import hashlib
-            file=out/(re.sub(r'[^a-z0-9]+','-',t.lower()).strip('-')[:65]+"-"+str(y)+"-"+hashlib.sha256(k.encode()).hexdigest()[:8]+".jpg")
-            im.save(file,quality=88,optimize=True)
+            host=urllib.parse.urlsplit(u).hostname or ""
+            if host.endswith(("ytimg.com","youtube.com")) or "/thumb/" in urllib.parse.urlsplit(u).path:
+                continue
+            image=get(u)
+            with Image.open(io.BytesIO(image)) as im:
+                im.load()
+                if im.width<350 or not 1.3<=im.height/im.width<=2.1:continue
+                extension={"JPEG":"jpg","PNG":"png","WEBP":"webp"}.get(im.format)
+                if not extension:continue
+            identity=hashlib.sha256(k.encode()).hexdigest()[:8]
+            version=hashlib.sha256(image).hexdigest()[:12]
+            slug=re.sub(r'[^a-z0-9]+','-',t.lower()).strip('-')[:65]
+            file=out/f"{slug}-{y}-{identity}-{version}.{extension}"
+            if not file.exists():
+                with file.open("xb") as f:f.write(image)
             return k,file.as_posix(),{"provider":source,"url":u},None
         except Exception:continue
     return k,None,None,"No validated portrait found"

@@ -109,7 +109,58 @@
     "Being Erica|2009": "posters/being-erica-2009-795e6b2b.jpg",
     "Doc Martin|2004": "posters/doc-martin-2004-2b8d991e.jpg",
     "McLeod's Daughters|2001": "posters/mcleod-s-daughters-2001-106e9312.jpg",
-    "The Ultimate Gift|2006": "posters/the-ultimate-gift-2006-1511a539.jpg"
+    "The Ultimate Gift|2006": "posters/the-ultimate-gift-2006-1511a539.jpg",
+    "Ghostbusters|1984": "posters/ghostbusters-1984-76fcc534.jpg",
+    "Total Recall|2012": "posters/total-recall-2012-08f04733.jpg",
+    "Joe Dirt|2001": "posters/joe-dirt-2001-8e2de088.jpg",
+    "Warcraft|2016": "posters/warcraft-2016-66d3043c.jpg",
+    "Men in Black II|2002": "posters/men-in-black-ii-2002-a6615f1b.jpg",
+    "Men in Black 3|2012": "posters/men-in-black-3-2012-a9e58fc6.jpg",
+    "2012|2009": "posters/2012-2009-c3f13f00.jpg",
+    "Red Dawn (2012)|2012": "posters/red-dawn-2012-2012-b1454a66.jpg",
+    "Kubo and the Two Strings|2016": "posters/kubo-and-the-two-strings-2016-db37c776.jpg",
+    "Sidelined: The QB and Me|2024": "posters/sidelined-the-qb-and-me-2024-2502a15b.jpg",
+    "Hot Pursuit|2015": "posters/hot-pursuit-2015-d4f47d4c.jpg",
+    "The Secret Life of Pets 2|2019": "posters/the-secret-life-of-pets-2-2019-1e22ea0b.jpg",
+    "Godzilla: Final Wars|2004": "posters/godzilla-final-wars-2004-858f3c92.jpg",
+    "Sidelined 2: Intercepted|2025": "posters/sidelined-2-intercepted-2025-419225f1.jpg",
+    "Blacklight|2022": "posters/blacklight-2022-8e02cc6b.jpg",
+    "Ever After: A Cinderella Story|1998": "posters/ever-after-a-cinderella-story-1998-30702642.jpg",
+    "Transcendence|2014": "posters/transcendence-2014-b3cc9f16.jpg",
+    "Men in Black: International|2019": "posters/men-in-black-international-2019-9cc3f0ef.jpg",
+    "Pokémon: The First Movie|1998": "posters/pok-mon-the-first-movie-1998-a6b0cdd7.jpg",
+    "Captain Underpants: The First Epic Movie|2017": "posters/captain-underpants-the-first-epic-movie-2017-b056a7f6.jpg",
+    "Ip Man: Kung Fu Legend|2026": "posters/ip-man-kung-fu-legend-2026-0dc5aa11.jpg",
+    "The Fire Inside|2024": "posters/the-fire-inside-2024-cff6bf3f.jpg",
+    "Red Dawn|1984": "posters/red-dawn-1984-8accac2c.jpg",
+    "Uptown Girls|2003": "posters/uptown-girls-2003-1d1f80ff.jpg",
+    "Akeelah and the Bee|2006": "posters/akeelah-and-the-bee-2006-e37b51d3.jpg",
+    "Tyler Perry's Diary of a Mad Black Woman|2005": "posters/tyler-perry-s-diary-of-a-mad-black-woman-2005-0b083f61.jpg",
+    "Never Back Down|2008": "posters/never-back-down-2008-247322d8.jpg",
+    "Code Name: The Cleaner|2007": "posters/code-name-the-cleaner-2007-0ee8aee7.jpg",
+    "Ender's Game|2013": "posters/ender-s-game-2013-0d346c82.jpg",
+    "Saving Private Perez|2011": "posters/saving-private-perez-2011-31519ed8.jpg",
+    "Forever My Girl|2018": "posters/forever-my-girl-2018-0cd896e0.jpg",
+    "Obsessed|2009": "posters/obsessed-2009-37160319.jpg",
+    "The Green Hornet|2011": "posters/the-green-hornet-2011-d1711a0a.jpg",
+    "Ghost in the Shell|2017": "posters/ghost-in-the-shell-2017-128d9054.jpg",
+    "Noah|2014": "posters/noah-2014-5cde299a.jpg",
+    "Pearl Harbor|2001": "posters/pearl-harbor-2001-2fa6dc59.jpg",
+    "The Karate Kid|2010": "posters/the-karate-kid-2010-6109e42b.jpg",
+    "Son of Bigfoot|2017": "posters/son-of-bigfoot-2017-b9b7af1d.jpg",
+    "Exodus: Gods and Kings|2014": "posters/exodus-gods-and-kings-2014-837e7273.jpg",
+    "The Flight Before Christmas|2015": "posters/the-flight-before-christmas-2015-475919e9.jpg",
+    "ATL|2006": "posters/atl-2006-c80785b3.jpg",
+    "Colombiana|2011": "posters/colombiana-2011-f24d5c3e.jpg",
+    "The One|2001": "posters/the-one-2001-462e1067.jpg",
+    "Wild Hogs|2007": "posters/wild-hogs-2007-1dc2683e.jpg",
+    "ParaNorman|2012": "posters/paranorman-2012-d203ccbd.jpg",
+    "Coraline|2009": "posters/coraline-2009-ecbcf37d.jpg",
+    "The Boxtrolls|2014": "posters/the-boxtrolls-2014-3a3742cd.jpg",
+    "The Fifth Element|1997": "posters/the-fifth-element-1997-f10cc227.jpg",
+    "Jumanji|1995": "posters/jumanji-1995-e756a229.jpg",
+    "Salt|2010": "posters/salt-2010-f500cb6c.jpg",
+    "24: Legacy|2017": "posters/24-legacy-2017-3197e2e6.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -491,6 +542,210 @@
     "The Ultimate Gift|2006": {
       "provider": "Wikipedia",
       "url": "https://upload.wikimedia.org/wikipedia/en/d/d8/Theatrical_poster_of_film%2C_The_Ultimate_Gift%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Ghostbusters|1984": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/zA47gzZ5Kko_Mg==/03e66f81-7a6d-4259-9ef5-453647e4603b/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Total Recall|2012": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/WENf6oggCC3ZDQ==/b2cd5e48-36ea-4b67-87f8-6ae0d1d6fde7/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Joe Dirt|2001": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/5UW-N3maxvuw9g==/26ca3e0c-d7a0-4ac9-aa4c-2c25c8235c62/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Warcraft|2016": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/1_KRKyEdA-zEdQ==/dc15f7e8-ab64-4fdf-ad39-2e7c0af8fea2/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Men in Black II|2002": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/FXkHG49uhCqshg==/6c1fed7f-71b7-46ff-8cbf-fa8879598ee4/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Men in Black 3|2012": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Sg9zWNUEj2OObw==/41c83f0c-35e8-4022-baf8-ded293de3be0/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "2012|2009": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/FCdpAlEQA-7kow==/22f87cb2-3b6d-402e-82e5-37642bcf63a9/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Red Dawn (2012)|2012": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/tEjHOMPuQbPoiw==/f50241bb-4e63-4fe5-9404-e6df139d0ed1/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Kubo and the Two Strings|2016": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/ErEcrKRH7DePnA==/6922a76e-9833-468c-990f-ba97078bd7ae/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Sidelined: The QB and Me|2024": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Z-M31dT4dA_x2g==/25a071e7-4c30-4e98-9842-a6d10be76e01/CJgDEMcEIghvcmlnaW5hbCoGYm90dG9tMgRkYXJrOgUxLjEuOQ=="
+    },
+    "Hot Pursuit|2015": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/kQ-HkGpyhr8QqQ==/d2b2606f-e52d-4e9e-a70e-1177685ff3cf/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Secret Life of Pets 2|2019": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/c40tsz785LMvSw==/f47d9815-8fce-4234-b201-d4485183a044/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Godzilla: Final Wars|2004": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/8YSbyNn-Mh1BRQ==/1477284a-953c-46f9-b9ae-e2feb5c1b8b2/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Sidelined 2: Intercepted|2025": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/ot_LC6hkQetyPw==/f7e26d58-4b37-4b6b-8a0e-2428c9111be9/CJgDEMcEIghvcmlnaW5hbCoGYm90dG9tMgVsaWdodDoFMS4xLjk="
+    },
+    "Blacklight|2022": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/G3aq3GSe0lbn9A==/0b2eac25-ccce-4a86-a752-53806ec17bf2/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Ever After: A Cinderella Story|1998": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/oOYQbhNsxe0jYA==/b22e2930-4894-4872-bfa1-810246f12f2d/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Transcendence|2014": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/X1bLSw7rzq4-rA==/e7e90693-546b-43eb-b2c4-6494fba1e78b/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Men in Black: International|2019": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/CHF8lW3taZfffg==/58a4ab97-2219-41bd-9cba-6a4f970748f8/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Pokémon: The First Movie|1998": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/spA2Oaj5OrnLeQ==/5b948791-5d77-4438-85e0-0117a66d05cf/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Captain Underpants: The First Epic Movie|2017": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/NGYC60_xF-XQrw==/da16010a-c033-4bf4-9b2f-aeff3bd5d760/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Ip Man: Kung Fu Legend|2026": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/KCdbcNms2kix6g==/33bb9878-94d6-415b-98fe-63d82d03b4c4/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Fire Inside|2024": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/kITuizZBifRH9A==/24f5d975-d27d-48db-8019-418ece3a1d27/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Red Dawn|1984": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Fy4B8NbVOYzfxg==/ed6a93e5-585e-41d0-97de-6118721b6390/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Uptown Girls|2003": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/T8kCYe-1t-PkjA==/003f76ca-29c8-49d6-875d-163bf4580af4/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Akeelah and the Bee|2006": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/nFKsaiZlenIaew==/a0a8f4fb-5c58-4304-82d7-e78f790c449e/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Tyler Perry's Diary of a Mad Black Woman|2005": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/cVh0ey-XLDgyjQ==/86af6078-5dbb-49c5-9760-d3c6aba43135/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Never Back Down|2008": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/2WbkI-7IiKy1LQ==/3e218025-8077-4fc4-96ef-0de7bccd8439/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Code Name: The Cleaner|2007": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Vz7nyoElgbM4dw==/593f7da7-faaa-4be0-ae0e-887a2fa28d54/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Ender's Game|2013": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/ubZjbolQmoycjQ==/4c2aacc0-ce6c-4a11-aba1-4c78fc285684/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Saving Private Perez|2011": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/iNfXWlRzXnM0jQ==/c653e560-1113-4e37-8588-b67566d08dfc/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Forever My Girl|2018": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/H06LJ2np0XSS7g==/9deaab1b-0f7c-4079-a67b-9f7d5e079996/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Obsessed|2009": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/AKzb4IAonink1g==/5e86c2cd-9abb-4715-8652-f29bf375c653/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Green Hornet|2011": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/hP0KaySYOXhGvg==/429da854-79fc-42f0-b406-b0b942f3501e/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Ghost in the Shell|2017": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/pNdexu45qjhwQQ==/f58fc258-395d-45f4-b713-53e1fa9e3bbf/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Noah|2014": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/fz--FQgIpN81Yg==/4c6dbcc4-5f61-46c8-8586-3825d416c889/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Pearl Harbor|2001": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/dXHseTsrN4Rxfg==/049af6e2-87e7-4704-90cf-486a015b2dfd/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Karate Kid|2010": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/xUJH_D48ZVhInQ==/53d68755-9b94-4a69-8315-918162261b6f/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Son of Bigfoot|2017": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/zsmpl5O-bTIffw==/7a0122ff-9ba5-40c0-96df-fa1d60ed3aa3/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Exodus: Gods and Kings|2014": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/TQJFPt6BkYG7Mw==/deb8a9bf-6680-4788-ae37-78f10cfcb486/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Flight Before Christmas|2015": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/wW0tvCIehO3P2Q==/0eb6e70f-8f39-47b8-bce8-52ca33dcfc1e/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "ATL|2006": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/n4m07yD08bH1kw==/0282d092-45d8-4633-b2ba-50294b159122/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Colombiana|2011": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/YP3sRBNJBp7ibw==/5289eefa-9b97-4c8c-a04f-1a3dc9614006/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The One|2001": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/IWegBYztunSZbQ==/bf7456ec-9296-4076-9c36-193bf9bccc60/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Wild Hogs|2007": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/lCjyEG7aHydgXQ==/e2e4d303-e75d-4f1c-941a-46d81ef95564/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "ParaNorman|2012": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/1nlP6xt7dj9kyA==/042ea234-84b5-41ab-9adb-e0f5dc0f3c2e/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Coraline|2009": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/MtE7f6KX7AimYg==/5330e6cd-701d-49b6-8da5-5d6a6c81288e/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Boxtrolls|2014": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/GGOtlVUa9aRwLA==/682d80b1-ea47-40b8-b84a-59dbf4f4cbb2/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Fifth Element|1997": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/KTAM0UkZ1LPqaA==/4ca84445-0fd5-4b63-a066-beb7305a05e4/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Jumanji|1995": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/RYViDeYCqp7ZJg==/04f56a51-37d5-46de-baf4-a73fc00c4f5b/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Salt|2010": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/hoGECFwAQBnu6A==/5f4520fe-6a7d-4a26-a116-becbede01bd5/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "24: Legacy|2017": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/lShZrumI3FBP8A==/a1f210d8-8989-4cae-80e8-968bcf833d74/CJgDEMcEOgUxLjEuOQ=="
     }
   },
   "missing": [

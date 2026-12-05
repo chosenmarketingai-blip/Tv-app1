@@ -929,5 +929,413 @@
     "type": "Movies",
     "artwork": null,
     "embedded": true
+  },
+  {
+    "title": "Ghostbusters",
+    "year": 1984,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100000784/ghostbusters",
+    "embedded": false
+  },
+  {
+    "title": "Total Recall",
+    "year": 2012,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100001132/total-recall",
+    "embedded": false
+  },
+  {
+    "title": "Joe Dirt",
+    "year": 2001,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100002007/joe-dirt",
+    "embedded": false
+  },
+  {
+    "title": "Warcraft",
+    "year": 2016,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100002061/warcraft",
+    "embedded": false
+  },
+  {
+    "title": "Men in Black II",
+    "year": 2002,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100002157/men-in-black-ii",
+    "embedded": false
+  },
+  {
+    "title": "Men in Black 3",
+    "year": 2012,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100002302/men-in-black-3",
+    "embedded": false
+  },
+  {
+    "title": "2012",
+    "year": 2009,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100002888/2012",
+    "embedded": false
+  },
+  {
+    "title": "Red Dawn (2012)",
+    "year": 2012,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100006402/red-dawn-2012",
+    "embedded": false
+  },
+  {
+    "title": "Kubo and the Two Strings",
+    "year": 2016,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100010429/kubo-and-the-two-strings",
+    "embedded": false
+  },
+  {
+    "title": "Sidelined: The QB and Me",
+    "year": 2024,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100028262/sidelined-the-qb-and-me",
+    "embedded": false
+  },
+  {
+    "title": "Hot Pursuit",
+    "year": 2015,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100032659/hot-pursuit",
+    "embedded": false
+  },
+  {
+    "title": "The Secret Life of Pets 2",
+    "year": 2019,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100034844/the-secret-life-of-pets-2",
+    "embedded": false
+  },
+  {
+    "title": "Godzilla: Final Wars",
+    "year": 2004,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100039783/godzilla-final-wars",
+    "embedded": false
+  },
+  {
+    "title": "Sidelined 2: Intercepted",
+    "year": 2025,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100045220/sidelined-2-intercepted",
+    "embedded": false
+  },
+  {
+    "title": "Blacklight",
+    "year": 2022,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100050211/blacklight",
+    "embedded": false
+  },
+  {
+    "title": "Ever After: A Cinderella Story",
+    "year": 1998,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100051185/ever-after-a-cinderella-story",
+    "embedded": false
+  },
+  {
+    "title": "Transcendence",
+    "year": 2014,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100055395/transcendence",
+    "embedded": false
+  },
+  {
+    "title": "Men in Black: International",
+    "year": 2019,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100058315/men-in-black-international",
+    "embedded": false
+  },
+  {
+    "title": "Pokémon: The First Movie",
+    "year": 1998,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100060161/pok-mon-the-first-movie",
+    "embedded": false
+  },
+  {
+    "title": "Captain Underpants: The First Epic Movie",
+    "year": 2017,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100062279/captain-underpants-the-first-epic-movie",
+    "embedded": false
+  },
+  {
+    "title": "Ip Man: Kung Fu Legend",
+    "year": 2026,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100063516/ip-man-kung-fu-legend",
+    "embedded": false
+  },
+  {
+    "title": "The Fire Inside",
+    "year": 2024,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100066942/the-fire-inside",
+    "embedded": false
+  },
+  {
+    "title": "Red Dawn",
+    "year": 1984,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/312193/red-dawn",
+    "embedded": false
+  },
+  {
+    "title": "Uptown Girls",
+    "year": 2003,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/312200/uptown-girls",
+    "embedded": false
+  },
+  {
+    "title": "Akeelah and the Bee",
+    "year": 2006,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/329421/akeelah-and-the-bee",
+    "embedded": false
+  },
+  {
+    "title": "Tyler Perry's Diary of a Mad Black Woman",
+    "year": 2005,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/464315/tyler-perry-s-diary-of-a-mad-black-woman",
+    "embedded": false
+  },
+  {
+    "title": "Never Back Down",
+    "year": 2008,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/465288/never-back-down",
+    "embedded": false
+  },
+  {
+    "title": "Code Name: The Cleaner",
+    "year": 2007,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/469130/code-name-the-cleaner",
+    "embedded": false
+  },
+  {
+    "title": "Ender's Game",
+    "year": 2013,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/524722/ender-s-game",
+    "embedded": false
+  },
+  {
+    "title": "Saving Private Perez",
+    "year": 2011,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/569484/saving-private-perez",
+    "embedded": false
+  },
+  {
+    "title": "Forever My Girl",
+    "year": 2018,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/569757/forever-my-girl",
+    "embedded": false
+  },
+  {
+    "title": "Obsessed",
+    "year": 2009,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/571078/obsessed",
+    "embedded": false
+  },
+  {
+    "title": "The Green Hornet",
+    "year": 2011,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/590936/the-green-hornet",
+    "embedded": false
+  },
+  {
+    "title": "Ghost in the Shell",
+    "year": 2017,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/598406/ghost-in-the-shell",
+    "embedded": false
+  },
+  {
+    "title": "Noah",
+    "year": 2014,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/598414/noah",
+    "embedded": false
+  },
+  {
+    "title": "Pearl Harbor",
+    "year": 2001,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/603320/pearl-harbor",
+    "embedded": false
+  },
+  {
+    "title": "The Karate Kid",
+    "year": 2010,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/609721/the-karate-kid",
+    "embedded": false
+  },
+  {
+    "title": "Son of Bigfoot",
+    "year": 2017,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/611638/son-of-bigfoot",
+    "embedded": false
+  },
+  {
+    "title": "Exodus: Gods and Kings",
+    "year": 2014,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/617465/exodus-gods-and-kings",
+    "embedded": false
+  },
+  {
+    "title": "The Flight Before Christmas",
+    "year": 2015,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/626757/the-flight-before-christmas",
+    "embedded": false
+  },
+  {
+    "title": "ATL",
+    "year": 2006,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/637111/atl",
+    "embedded": false
+  },
+  {
+    "title": "Colombiana",
+    "year": 2011,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/642405/colombiana",
+    "embedded": false
+  },
+  {
+    "title": "The One",
+    "year": 2001,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/645252/the-one",
+    "embedded": false
+  },
+  {
+    "title": "Wild Hogs",
+    "year": 2007,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/655137/wild-hogs",
+    "embedded": false
+  },
+  {
+    "title": "ParaNorman",
+    "year": 2012,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/667314/paranorman",
+    "embedded": false
+  },
+  {
+    "title": "Coraline",
+    "year": 2009,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/667315/coraline",
+    "embedded": false
+  },
+  {
+    "title": "The Boxtrolls",
+    "year": 2014,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/667316/the-boxtrolls",
+    "embedded": false
+  },
+  {
+    "title": "The Fifth Element",
+    "year": 1997,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/670407/the-fifth-element",
+    "embedded": false
+  },
+  {
+    "title": "Jumanji",
+    "year": 1995,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/672282/jumanji",
+    "embedded": false
+  },
+  {
+    "title": "Salt",
+    "year": 2010,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/695549/salt",
+    "embedded": false
+  },
+  {
+    "title": "24: Legacy",
+    "year": 2017,
+    "type": "Series",
+    "artwork": null,
+    "source": "https://tubitv.com/series/300006346/24-legacy",
+    "embedded": false
   }
 ]
