@@ -195,7 +195,41 @@
     "Jason and the Argonauts|1963": "posters/jason-and-the-argonauts-1963-f9a82f06.jpg",
     "Source Code|2011": "posters/source-code-2011-7d8448cd.jpg",
     "Big Trouble in Little China|1986": "posters/big-trouble-in-little-china-1986-0dd6fe95.jpg",
-    "The Batman|2004": "posters/the-batman-2004-f294b9af.jpg"
+    "The Batman|2004": "posters/the-batman-2004-f294b9af.jpg",
+    "Tad: The Lost Explorer|2012": "posters/tad-the-lost-explorer-2012-9ba7e7b2.jpg",
+    "Khumba|2013": "posters/khumba-2013-73d91ea0.jpg",
+    "Air Buddies|2006": "posters/air-buddies-2006-1c6652ba.jpg",
+    "Air Bud: World Pup|2000": "posters/air-bud-world-pup-2000-275372ee.jpg",
+    "MVP: Most Valuable Primate|2000": "posters/mvp-most-valuable-primate-2000-e045a3f9.jpg",
+    "Chestnut: Hero of Central Park|2004": "posters/chestnut-hero-of-central-park-2004-7540933d.jpg",
+    "Father Brown (1974)|1974": "posters/father-brown-1974-1974-37a9599a.jpg",
+    "Wiener Dog Nationals|2013": "posters/wiener-dog-nationals-2013-b6e97047.jpg",
+    "Jack and the Beanstalk|2009": "posters/jack-and-the-beanstalk-2009-91b01175.jpg",
+    "Air Bud: Seventh Inning Fetch|2002": "posters/air-bud-seventh-inning-fetch-2002-622f9737.jpg",
+    "Air Bud: Spikes Back|2003": "posters/air-bud-spikes-back-2003-23e693cb.jpg",
+    "The Librarian: Curse of the Judas Chalice|2008": "posters/the-librarian-curse-of-the-judas-chalice-2008-5fdde185.jpg",
+    "Jack Reacher|2012": "posters/jack-reacher-2012-0f5a26b7.jpg",
+    "Gone in 60 Seconds|2000": "posters/gone-in-60-seconds-2000-ff424b87.jpg",
+    "Eagle Eye|2008": "posters/eagle-eye-2008-23f32db8.jpg",
+    "Need for Speed|2014": "posters/need-for-speed-2014-38e5cf7d.jpg",
+    "Rescue Dawn|2006": "posters/rescue-dawn-2006-ebbecb7c.jpg",
+    "The Waterboy|1998": "posters/the-waterboy-1998-4cd5d182.jpg",
+    "Walking Tall|2004": "posters/walking-tall-2004-092956ab.jpg",
+    "Adam the First|2024": "posters/adam-the-first-2024-59be8b98.jpg",
+    "The Chosen|2019": "posters/the-chosen-2019-8618833e.jpg",
+    "Three Wishes for Cinderella|2021": "posters/three-wishes-for-cinderella-2021-7f698514.jpg",
+    "Zulu|1964": "posters/zulu-1964-be39178f.jpg",
+    "The Tourist|2010": "posters/the-tourist-2010-21710324.jpg",
+    "Déjà Vu|2006": "posters/d-j-vu-2006-d7b73d01.jpg",
+    "Venomous|2002": "posters/venomous-2002-f108d6e3.jpg",
+    "The Ultimate Life|2013": "posters/the-ultimate-life-2013-69351c99.jpg",
+    "Frontier|2018": "posters/frontier-2018-3256b635.jpg",
+    "Used People|1992": "posters/used-people-1992-6654e54f.jpg",
+    "The Dollmaker|1984": "posters/the-dollmaker-1984-3e30546a.jpg",
+    "Valley of the Lanterns|2018": "posters/valley-of-the-lanterns-2018-8fff8e1a.jpg",
+    "Underdogs|2013": "posters/underdogs-2013-49fcdfc8.jpg",
+    "Space Pups|2023": "posters/space-pups-2023-8717cfe2.jpg",
+    "Horse Camp: A Treasure Tail|2023": "posters/horse-camp-a-treasure-tail-2023-e7c284ed.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -921,47 +955,183 @@
     "The Batman|2004": {
       "provider": "Tubi title-page portrait artwork",
       "url": "https://canvas-lb.tubitv.com/opts/5xmP5Ux01vxjcg==/a333fd97-0474-4acd-b767-12d6629ec643/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Tad: The Lost Explorer|2012": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/0/06/Tad%2C_The_Lost_Explorer_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/Tad%2C_The_Lost_Explorer"
+    },
+    "Khumba|2013": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/ef/Khumba_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/Khumba"
+    },
+    "Air Buddies|2006": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Airbuddies.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/Air_Buddies"
+    },
+    "Air Bud: World Pup|2000": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/7/70/Air_bud_world_pup2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/Air_Bud%3A_World_Pup"
+    },
+    "MVP: Most Valuable Primate|2000": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/b9/Most_Valuable_Primate_Movie_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/MVP%3A_Most_Valuable_Primate"
+    },
+    "Chestnut: Hero of Central Park|2004": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/7/75/Chestnut_-_Hero_of_Central_Park_%282004%29_DVD_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/Chestnut%3A_Hero_of_Central_Park"
+    },
+    "Father Brown (1974)|1974": {
+      "provider": "TVmaze original image",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/604/1510941.jpg",
+      "page": "https://www.tvmaze.com/shows/35876/father-brown"
+    },
+    "Wiener Dog Nationals|2013": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Rgz9bJ4mBGI3Sg==/10d950d7-2d82-42cf-9c8a-978102bff0d1/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100042259/wiener-dog-nationals"
+    },
+    "Jack and the Beanstalk|2009": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/5/56/Jack_and_the_Beanstalk_%282009_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/Jack_and_the_Beanstalk_%282009_film%29"
+    },
+    "Air Bud: Seventh Inning Fetch|2002": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/dFLdImyqMAuqPA==/6de41a59-daf2-4ede-b782-a5655bd11479/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100059189/air-bud-seventh-inning-fetch"
+    },
+    "Air Bud: Spikes Back|2003": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/42/AIR_BUD_SPIKES_BACK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/Air_Bud%3A_Spikes_Back"
+    },
+    "The Librarian: Curse of the Judas Chalice|2008": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/1/13/DVD_cover_of_The_Librarian-_Curse_of_the_Judas_Chalice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/The_Librarian%3A_Curse_of_the_Judas_Chalice"
+    },
+    "Jack Reacher|2012": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/d1/Jack_Reacher_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/Jack_Reacher_%28film%29"
+    },
+    "Gone in 60 Seconds|2000": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/kaLemWuAQ50Vpg==/68b91aaf-9c04-469f-a326-7cd20fbca623/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/608219/gone-in-60-seconds"
+    },
+    "Eagle Eye|2008": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/yZcAM_Wz82ml0A==/150ad22a-a6ac-4ee0-96b5-1e74ef11abf2/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/500769/eagle-eye"
+    },
+    "Need for Speed|2014": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/hcokQEVLwAF3PA==/4f813f6f-e9d6-4bfb-a89c-42296814c0e5/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/655346/need-for-speed"
+    },
+    "Rescue Dawn|2006": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/e035Ze11u15IhA==/0f2ebf43-3639-4539-8ca3-ac5ec6f58ddd/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/405451/rescue-dawn"
+    },
+    "The Waterboy|1998": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/OhfZ_Qomx5RAEw==/bbe02973-6041-4058-9da4-1ce330f709f3/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/639561/the-waterboy"
+    },
+    "Walking Tall|2004": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/laZa3WBbMUMT6A==/b8b96746-68b0-4dde-98da-c8866adccd11/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/303092/walking-tall"
+    },
+    "Adam the First|2024": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/dLKr1RhsHCxrOA==/2e5480d0-347e-4e85-8064-1de21b997e84/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100040032/adam-the-first"
+    },
+    "The Chosen|2019": {
+      "provider": "TVmaze original image",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/208/521662.jpg",
+      "page": "https://www.tvmaze.com/shows/43464/the-chosen"
+    },
+    "Three Wishes for Cinderella|2021": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/0Mm9Ogov9rBg-Q==/211e7aab-dcc4-4d1c-ac8e-71262d9fe79b/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100004543/three-wishes-for-cinderella"
+    },
+    "Zulu|1964": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/u71zoa62OAw-vw==/f28e6a2f-acca-4ae8-ac8a-0381559eb913/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/698087/zulu"
+    },
+    "The Tourist|2010": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/28/The_Tourist_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/The_Tourist_%282010_film%29"
+    },
+    "Déjà Vu|2006": {
+      "provider": "Wikipedia original poster file",
+      "url": "https://upload.wikimedia.org/wikipedia/en/c/cf/DejaVuBigPoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "page": "https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_%282006_film%29"
+    },
+    "Venomous|2002": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/8PJAfPUxcZNtNA==/de600340-0fab-46e8-b040-3068767f3fec/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100006357/venomous"
+    },
+    "The Ultimate Life|2013": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/ZkudOaZpz9el0w==/710f2a69-1fcf-477a-a2e5-7a30b53373dd/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/341862/the-ultimate-life"
+    },
+    "Frontier|2018": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/KEJA1gs_Df8YOA==/7327b9f9-6ce4-4ec0-aa10-f04dbbf32c4c/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/616064/frontier-dubbed"
+    },
+    "Used People|1992": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/rVGxSu1Q1ad62g==/981187c3-24f2-4731-b69a-f8bba82bc2ea/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100006356/used-people"
+    },
+    "The Dollmaker|1984": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/lAH-yq30iFlIHw==/8381ae77-1663-4bf1-9041-c65cbd6488bf/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100003792/the-dollmaker"
+    },
+    "Valley of the Lanterns|2018": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/202117273/s718/valley-of-the-lanterns.jpg",
+      "page": "https://www.justwatch.com/us/movie/valley-of-the-lanterns"
+    },
+    "Underdogs|2013": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/157441570/s718/underdogs-2013.jpg",
+      "page": "https://www.justwatch.com/us/movie/underdogs-2013"
+    },
+    "Space Pups|2023": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/305915090/s718/space-pups.jpg",
+      "page": "https://www.justwatch.com/us/movie/space-pups"
+    },
+    "Horse Camp: A Treasure Tail|2023": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/305706078/s718/horse-camp-a-treasure-tail.jpg",
+      "page": "https://www.justwatch.com/us/movie/horse-camp-a-treasure-tail"
     }
   },
   "missing": [
-    "Adam the First|2024",
-    "Air Bud: Seventh Inning Fetch|2002",
-    "Air Bud: Spikes Back|2003",
-    "Air Bud: World Pup|2000",
-    "Air Buddies|2006",
-    "Chestnut: Hero of Central Park|2004",
-    "Déjà Vu|2006",
-    "Eagle Eye|2008",
     "Eyes for the Job|2017",
-    "Father Brown (1974)|1974",
-    "Frontier|2018",
-    "Gone in 60 Seconds|2000",
     "Goodtaste with Tanji|2016",
-    "Horse Camp: A Treasure Tail|2023",
-    "Jack Reacher|2012",
-    "Jack and the Beanstalk|2009",
-    "Khumba|2013",
-    "MVP: Most Valuable Primate|2000",
     "MasterChef|2024",
-    "Need for Speed|2014",
     "Rachael Ray's Italian Dream Home|2024",
-    "Rescue Dawn|2006",
-    "Space Pups|2023",
-    "Tad: The Lost Explorer|2012",
-    "The Chosen|2017",
-    "The Chosen|2019",
-    "The Dollmaker|1984",
-    "The Librarian: Curse of the Judas Chalice|2008",
-    "The Tourist|2010",
-    "The Ultimate Life|2013",
-    "The Waterboy|1998",
-    "Three Wishes for Cinderella|2021",
-    "Underdogs|2013",
-    "Used People|1992",
-    "Valley of the Lanterns|2018",
-    "Venomous|2002",
-    "Walking Tall|2004",
-    "Wiener Dog Nationals|2013",
-    "Zulu|1964"
+    "The Chosen|2017"
   ]
 }
