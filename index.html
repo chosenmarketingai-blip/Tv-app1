@@ -346,8 +346,8 @@ const titleDescriptions = {
   "21 Jump Street|1987": "Young police officers go undercover as students to investigate crimes in high schools and other places where older officers would stand out."
 };
 const validId=id=>typeof id==="string"&&/^[A-Za-z0-9_-]{11}$/.test(id);
-const native=d=>d[0]==="Big Buck Bunny";
-function playable(d){if(!d||isUnavailable43(d))return false;return native(d)||validId(filmMetadata.get(d)?.id)||!!episodeMap.get(d)?.episodes?.some(e=>validId(e.id))||!!distributorSeasons.get(d[0])?.some(s=>typeof s[1]==="string"&&s[1].length>10)}
+const nativeUrl = d => nativeMedia[d[0]]?.url || episodeMap.get(d)?.episodes?.find(e => e.url)?.url;
+function playable(d){if(!d||isUnavailable43(d))return false;return nativeUrl(d)||validId(filmMetadata.get(d)?.id)||!!episodeMap.get(d)?.episodes?.some(e=>validId(e.id))||!!distributorSeasons.get(d[0])?.some(s=>typeof s[1]==="string"&&s[1].length>10)}
 const oldShelf=shelf;shelf=function(t,rows){return oldShelf(t,rows.filter(playable))};
 const priorRender=render;render=function(){priorRender();for(const b of main.querySelectorAll("[data-id]"))if(!playable(data[Number(b.dataset.id)]))b.remove();for(const section of main.querySelectorAll("section")){const rail=section.querySelector(".rail");if(rail&&!rail.children.length)section.remove()}if(["Movies","Series","My List","Search","Faith & Bible","Home & Garden","Food & Cooking","Reality TV","Kids & Family"].includes(tab)){const count=new Set([...main.querySelectorAll(".tile[data-id]")].map(b=>b.dataset.id)).size;const p=main.querySelector(".catalog45 p");if(p)p.textContent=count+" titles with in-app sources";if(!count){const s=document.createElement("section");s.textContent="No in-app sources are currently available in this section.";main.append(s)}}if(tab==="Home"){const hero=main.querySelector(".hero");if(hero&&!playable(data.find(d=>d[0]==="The Chosen")))hero.remove()}};
 detail=function(i){const d=data[i];if(!playable(d)){render();return}document.body.classList.remove("clean45","detail42");if(typeof captureScreen==="function")captureScreen({tab:tab,id:i});main.replaceChildren();const panel=document.createElement("section");panel.className="player48";main.append(panel);const screen=document.createElement("div");screen.className="screen48";panel.append(screen);const poster=document.createElement("button");poster.textContent="▶ Play here";screen.append(poster);const h=document.createElement("h1");h.textContent=d[0];panel.append(h);const meta=document.createElement("p");meta.className="muted";meta.textContent=d[1]+" · "+d[2];panel.append(meta);
@@ -358,10 +358,10 @@ if (description) {
   synopsis.textContent = description;
   panel.append(synopsis);
 }
-const actions=document.createElement("div");actions.className="actions48";const tv=document.createElement("button");tv.textContent = native(d) ? "AirPlay" : "Watch on TV";
-if (native(d)) tv.dataset.directAirplay = "true";
+const actions=document.createElement("div");actions.className="actions48";const tv=document.createElement("button");tv.textContent = nativeUrl(d) ? "AirPlay" : "Watch on TV";
+if (nativeUrl(d)) tv.dataset.directAirplay = "true";
 tv.onclick = () => {
-  if (native(d)) {
+  if (nativeUrl(d)) {
     if (window.streamOneAccounts && !window.streamOneAccounts.canPlay()) return;
     const video = showNativeVideo();
     if (typeof video.webkitShowPlaybackTargetPicker === "function") {
@@ -408,24 +408,34 @@ function playYoutube(id, playlist = false) {
   if (accounts && !playlist) accounts.trackYouTube(frame, key);
   status.textContent = "If the embedded video is unavailable or requests sign-in, playback is restricted by its source.";
 }
-const episodes=(episodeMap.get(d)?.episodes||[]).filter(e=>validId(e.id));const seasons=(distributorSeasons.get(d[0])||[]).filter(s=>typeof s[1]==="string"&&s[1].length>10);const movie=filmMetadata.get(d);
-function showNativeVideo() {
+const episodes=(episodeMap.get(d)?.episodes||[]).filter(e=>e.url || validId(e.id));const seasons=(distributorSeasons.get(d[0])||[]).filter(s=>typeof s[1]==="string"&&s[1].length>10);const movie=filmMetadata.get(d);
+function showNativeVideo(url) {
   const current = screen.querySelector("video");
-  if (current) return current;
+  const source = url || current?.src || nativeUrl(d);
+  if (current?.src === source) return current;
+  if (current) current.pause();
 
   const video = document.createElement("video");
   video.controls = true;
   video.playsInline = true;
   video.preload = "metadata";
   video.setAttribute("x-webkit-airplay", "allow");
-  video.src = nativeMedia[d[0]].url;
-  video.addEventListener("error", () => { status.textContent = "Video unavailable."; });
+  video.src = source;
+  video.addEventListener("error", () => {
+    if (video.isConnected) status.textContent = "Video unavailable.";
+  });
   video.addEventListener("webkitcurrentplaybacktargetiswirelesschanged", () => {
     if (video.webkitCurrentPlaybackTargetIsWireless && video.paused) startNativeVideo(video);
   });
   screen.style.backgroundImage = "none";
   screen.replaceChildren(video);
-  window.streamOneAccounts?.trackNative(video, "native:big-buck-bunny");
+  status.textContent = "";
+  const key = d[0] === "Big Buck Bunny" ? "native:big-buck-bunny" : "native:" + source;
+  window.streamOneAccounts?.trackNative(video, key);
+  if (current) {
+    current.removeAttribute("src");
+    current.load();
+  }
   return video;
 }
 function startNativeVideo(video) {
@@ -434,7 +444,7 @@ function startNativeVideo(video) {
   });
 }
 poster.onclick = () => {
-  if (native(d)) {
+  if (nativeUrl(d)) {
     if (window.streamOneAccounts && !window.streamOneAccounts.canPlay()) return;
     startNativeVideo(showNativeVideo());
   }
@@ -442,13 +452,44 @@ poster.onclick = () => {
   else if (episodes.length) playYoutube(episodes[0].id);
   else if (seasons.length) playYoutube(seasons[0][1], true);
 };
-if(d[4]==="Series"){const area=document.createElement("div");area.className="episodes48";const title=document.createElement("h2");title.textContent="Available episodes";area.append(title);for(const e of episodes){const b=document.createElement("button");b.textContent="▶ "+e.title;b.setAttribute("aria-pressed","false");b.onclick=()=>{area.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");playYoutube(e.id)};area.append(b)}for(const [n,id] of seasons){const b=document.createElement("button");b.textContent="▶ Season "+n+" playlist";b.onclick=()=>playYoutube(id,true);area.append(b)}panel.append(area);if (completeRows.includes(d)) {
-  const count = seasons.length || episodes.length;
-  const unit = seasons.length ? "season playlists" : episodes.every(e => e.title.startsWith("Part ")) ? "parts" : "episodes";
-  status.textContent = "Complete series · All " + count + " " + unit + " listed.";
-} else {
-  status.textContent = "Selected episodes and playlists are listed.";
-}}
+if (d[4] === "Series") {
+  const area = document.createElement("div");
+  area.className = "episodes48";
+  const title = document.createElement("h2");
+  title.textContent = "Available episodes";
+  area.append(title);
+  for (const episode of episodes) {
+    const button = document.createElement("button");
+    button.textContent = "▶ " + episode.title;
+    button.setAttribute("aria-pressed", "false");
+    button.onclick = () => {
+      if (window.streamOneAccounts && !window.streamOneAccounts.canPlay()) return;
+      for (const other of area.querySelectorAll("button[aria-pressed]")) {
+        other.setAttribute("aria-pressed", String(other === button));
+      }
+      if (episode.url) {
+        startNativeVideo(showNativeVideo(episode.url));
+      } else {
+        playYoutube(episode.id);
+      }
+    };
+    area.append(button);
+  }
+  for (const [number, id] of seasons) {
+    const button = document.createElement("button");
+    button.textContent = "▶ Season " + number + " playlist";
+    button.onclick = () => playYoutube(id, true);
+    area.append(button);
+  }
+  panel.append(area);
+  if (completeRows.includes(d)) {
+    const count = seasons.length || episodes.length;
+    const unit = seasons.length ? "season playlists" : episodes.every(e => e.title.startsWith("Part ")) ? "parts" : "episodes";
+    status.textContent = "Complete series · All " + count + " " + unit + " listed.";
+  } else {
+    status.textContent = "Selected episodes and playlists are listed.";
+  }
+}
 getArt(d).then(a=>{if(a?.poster&&screen.isConnected&&poster.isConnected&&!screen.dataset.localPoster){screen.style.backgroundImage='linear-gradient(#0006,#0009),url('+JSON.stringify(a.poster)+')';screen.style.backgroundSize="cover";screen.style.backgroundPosition="center"}}).catch(()=>{});window.scrollTo(0,0)};
 
 window.streamOneStopPlayback = () => {
@@ -458,10 +499,10 @@ window.streamOneWatchItems = () => {
   const items = [];
   for (const [index, row] of data.entries()) {
     if (!playable(row)) continue;
-    const episodeKeys = (episodeMap.get(row)?.episodes || []).filter(e => validId(e.id));
-    if (native(row) || validId(filmMetadata.get(row)?.id)) {
+    const episodeKeys = (episodeMap.get(row)?.episodes || []).filter(e => e.url || validId(e.id));
+    if (nativeMedia[row[0]] || validId(filmMetadata.get(row)?.id)) {
       items.push({
-        key: native(row) ? "native:big-buck-bunny" : "youtube:" + filmMetadata.get(row).id,
+        key: nativeMedia[row[0]] ? "native:big-buck-bunny" : "youtube:" + filmMetadata.get(row).id,
         title: row[0],
         open() {
           detail(index);
@@ -471,7 +512,7 @@ window.streamOneWatchItems = () => {
     }
     for (const [number, episode] of episodeKeys.entries()) {
       items.push({
-        key: "youtube:" + episode.id,
+        key: episode.url ? "native:" + episode.url : "youtube:" + episode.id,
         title: row[0] + " · " + episode.title,
         open() {
           detail(index);
@@ -739,7 +780,172 @@ for (const source of [
   {"title":"Beyond Belief: Fact or Fiction","year":1997,"rating":"TV-PG","genre":"Mystery & Suspense","description":"Each episode presents strange stories and asks you to guess which were inspired by real events and which were invented.","episodes":[{"title":"Season 1 · Episode 1","id":"qAJsml6We64"},{"title":"Season 1 · Episode 2","id":"XMFKJSJ5KhA"},{"title":"Season 2 · Episode 1","id":"RGxZVgp5kE0"}]},
   {"title":"The FBI Files","year":1998,"rating":"TV-14","genre":"Crime & Suspense","description":"Agents, witnesses, and forensic experts revisit federal investigations through interviews and dramatized reconstructions.","episodes":[{"title":"Polly Klaas: Kidnapped","id":"9G9oWPowwMA"}]},
   {"title":"Bloodline Detectives","year":2020,"rating":"TV-14","genre":"Crime & Suspense","description":"Nancy Grace introduces cold cases in which genetic genealogy gives investigators a new way to identify victims or suspects.","episodes":[{"title":"Season 1 · Episode 1 — Deadly Desire","id":"YgFwjeryE-k"}]},
-  {"title":"Sherlock Holmes","year":1954,"rating":"TV-PG","genre":"Mystery & Suspense","description":"Sherlock Holmes and Dr. Watson investigate puzzling crimes in Victorian London, following clues others overlook.","episodes":[{"title":"Season 1 · Episode 1 — The Case of the Cunningham Heritage","id":"o6M12uyqj8k"}]},
+  {
+    "title": "Sherlock Holmes",
+    "year": 1954,
+    "rating": "TV-PG",
+    "genre": "Mystery & Suspense",
+    "description": "Sherlock Holmes and Dr. Watson investigate puzzling crimes in Victorian London, following clues others overlook.",
+    "episodes": [
+      {
+        "title": "Season 1 · Episode 1 — The Case of the Cunningham Heritage",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S01.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 2 — The Case of Lady Beryl",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S02.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 3 — The Case of the Pennsylvania Gun",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S03.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 4 — The Case of the Texas Cowgirl",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S04.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 5 — The Case of the Belligerent Ghost",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S05.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 6 — The Case of the Shy Ballerina",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S06.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 7 — The Case of the Winthrop Legend",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S07.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 8 — The Case of the Blind Man's Bluff",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S08.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 9 — The Case of Harry Crocker",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S09.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 10 — The Mother Hubbard Case",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S10.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 11 — The Red-Headed League",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S11.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 12 — The Case of the Shoeless Engineer",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S12.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 13 — The Case of the Split Ticket",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S13.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 14 — The Case of the French Interpreter",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S14.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 15 — The Case of the Singing Violin",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S15.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 16 — The Case of the Greystone Inscription",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S16.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 17 — The Case of the Laughing Mummy",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S17.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 18 — The Case of the Thistle Killer",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S18.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 19 — The Case of the Vanished Detective",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S19.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 20 — The Case of the Careless Suffragette",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S20.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 21 — The Case of the Reluctant Carpenter",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S21.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 22 — The Case of the Deadly Prophecy",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S22.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 23 — The Case of the Christmas Pudding",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S23.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 24 — The Case of the Night Train Riddle",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S24.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 25 — The Case of the Violent Suitor",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S25.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 26 — The Case of the Baker Street Nursemaids",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S26.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 27 — The Case of the Perfect Husband",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S27.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 28 — The Case of the Jolly Hangman",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S28.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 29 — The Case of the Imposter Mystery",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S29.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 30 — The Case of the Eiffel Tower",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S30.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 31 — The Case of the Exhumed Client",
+        "url": "https://archive.org/download/SherlockHolmes1954-55/S31.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 32 — The Case of the Impromptu Performance",
+        "url": "https://archive.org/download/the-adventures-of-sherlock-holmes-s-03-e-01-reluctant-carpenter/The%20Adventures%20of%20Sherlock%20Holmes_S04E02_Impromptu%20Performance_prob4.ia.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 33 — The Case of the Baker Street Bachelors",
+        "url": "https://archive.org/download/the-adventures-of-sherlock-holmes-s-03-e-01-reluctant-carpenter/The%20Adventures%20of%20Sherlock%20Holmes_S04E03_Baker%20Street%20Bachelors.ia.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 34 — The Case of the Royal Murder",
+        "url": "https://archive.org/download/the-adventures-of-sherlock-holmes-s-03-e-01-reluctant-carpenter/The%20Adventures%20of%20Sherlock%20Holmes_S04E04_Royal%20Murder.ia.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 35 — The Case of the Haunted Gainsborough",
+        "url": "https://archive.org/download/the-adventures-of-sherlock-holmes-s-03-e-01-reluctant-carpenter/The%20Adventures%20of%20Sherlock%20Holmes_S04E05_Haunted%20Gainsborough.ia.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 36 — The Case of the Neurotic Detective",
+        "url": "https://archive.org/download/the-adventures-of-sherlock-holmes-s-03-e-01-reluctant-carpenter/The%20Adventures%20of%20Sherlock%20Holmes_S04E06_Neurotic%20Detective_prob4.ia.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 37 — The Case of the Unlucky Gambler",
+        "url": "https://archive.org/download/the-adventures-of-sherlock-holmes-s-03-e-01-reluctant-carpenter/The%20Adventures%20of%20Sherlock%20Holmes_S04E07_Unlucky%20Gambler.ia.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 38 — The Case of the Diamond Tooth",
+        "url": "https://archive.org/download/the-adventures-of-sherlock-holmes-s-03-e-01-reluctant-carpenter/The%20Adventures%20of%20Sherlock%20Holmes_S04E08_Diamond%20Tooth.ia.mp4"
+      },
+      {
+        "title": "Season 1 · Episode 39 — The Case of the Tyrant's Daughter",
+        "url": "https://archive.org/download/the-adventures-of-sherlock-holmes-s-03-e-01-reluctant-carpenter/The%20Adventures%20of%20Sherlock%20Holmes_S04E09_Tyrant%27s%20Daughter.ia.mp4"
+      }
+    ],
+    "complete": true
+  },
   {"title":"The Dick Van Dyke Show","year":1961,"rating":"TV-PG","genre":"Comedy","description":"Comedy writer Rob Petrie juggles the demands of a television variety show with life at home with his wife Laura and son Ritchie.","episodes":[{"title":"Season 1 · Episode 1 — The Sick Boy and the Sitter","id":"XHXG25zKhCI"},{"title":"Season 1 · Episode 2 — My Blonde-Haired Brunette","id":"WlZdqyrm4rE"}]},
   {"title":"The Red Green Show","year":1991,"rating":"TV-PG","genre":"Comedy","description":"Red Green and the Possum Lodge regulars turn household repairs and outdoor projects into increasingly ridiculous experiments.","episodes":[{"title":"Season 1 · Episode 1 — The Big Outboard","id":"FUXPuYZ4DEQ"},{"title":"Season 1 · Episode 2 — The Elvis Sighting","id":"HbOX7yyL8VM"}],"seasons":[[1,"PL1B7032B7794EACD3"],[2,"PL78B1B0E48A7BF317"],[3,"PL7157EB9819397C37"],[4,"PLAC94480E353C3F52"],[5,"PL873A957141B903D1"],[6,"PL2B5EF8DD806A6DD5"],[7,"PLFD0D1FB18C816E3D"],[8,"PL85CFDA9E38ED01F1"],[9,"PL948952E14836BF5C"],[10,"PL691F4DDFBF9CFFE1"],[11,"PLCE8C51A2299DAA37"],[12,"PLD71E1DE3A9DECE42"],[13,"PL101336834998F6AF"],[14,"PL4B3F0EC3DA76FEAD"],[15,"PL54C3FEA27A19484F"]],"complete":true},
   {"title":"The Kids in the Hall","year":1989,"rating":"TV-14","genre":"Comedy","description":"The Canadian sketch troupe takes familiar workplaces, families, and social rituals in surreal and often darkly funny directions.","episodes":[{"title":"Season 1 · Episode 1","id":"nrbzipREQeM"}]},
@@ -754,7 +960,7 @@ for (const source of [
 ]) {
   const { title, year, rating, genre, episodes, seasons, complete, id, channel, mins, description } = source;
   const kind = episodes ? "Series" : "Movies";
-  const watchUrl = "https://www.youtube.com/watch?v=" + (episodes ? episodes[0].id : id);
+  const watchUrl = episodes?.[0]?.url || "https://www.youtube.com/watch?v=" + (episodes ? episodes[0].id : id);
   let entry = data.find(row => row[0] === title && row[2] === year && row[4] === kind);
   if (!entry) {
     entry = [title, genre + " · " + rating, year, "#242424", kind, watchUrl];
@@ -769,7 +975,7 @@ for (const source of [
   }
 }
 </script><style>#streamBackBar #streamVersion34{display:inline!important;margin-left:auto;color:#ddd;font-size:11px;white-space:nowrap}#streamBackBar #refresh34{font-size:12px;color:white;background:#292929;padding:5px 8px}#streamBackBar #streamVersion34[data-failed="true"]{color:#ffb4b4}</style><script>
-(function(){const bar=document.getElementById("streamBackBar");if(!bar)return;const status=document.createElement("span");status.id="streamVersion34";status.textContent="v74";bar.append(status);const b=document.createElement("button");b.id="refresh34";b.textContent="Update ↻";b.onclick=()=>{const url=new URL(location.href);url.searchParams.set("refresh",Date.now().toString());location.replace(url.href)};bar.append(b);try{render();status.textContent="v74 · Ready"}catch(e){status.textContent="v74 · Error";status.dataset.failed="true";console.error(e)}window.addEventListener("error",e=>{if(e.error){status.textContent="v74 · Error";status.dataset.failed="true"}});releaseLabel.textContent="Version 74";document.querySelector("footer").firstChild.textContent="Stream One · Version 74 · Play inside Stream One."})();
+(function(){const bar=document.getElementById("streamBackBar");if(!bar)return;const status=document.createElement("span");status.id="streamVersion34";status.textContent="v75";bar.append(status);const b=document.createElement("button");b.id="refresh34";b.textContent="Update ↻";b.onclick=()=>{const url=new URL(location.href);url.searchParams.set("refresh",Date.now().toString());location.replace(url.href)};bar.append(b);try{render();status.textContent="v75 · Ready"}catch(e){status.textContent="v75 · Error";status.dataset.failed="true";console.error(e)}window.addEventListener("error",e=>{if(e.error){status.textContent="v75 · Error";status.dataset.failed="true"}});releaseLabel.textContent="Version 75";document.querySelector("footer").firstChild.textContent="Stream One · Version 75 · Play inside Stream One."})();
 </script><script>
-(function(){let checking=false;async function check(){if(checking||document.hidden)return;checking=true;try{const u=new URL("./build.json",location.href);u.searchParams.set("t",Date.now());const r=await fetch(u,{cache:"no-store"});if(!r.ok)return;const v=await r.json();if(v.version>74){const b=document.getElementById("refresh34");if(b){b.textContent="Update available";b.style.background="#b20710"}}}catch(e){}finally{checking=false}}document.addEventListener("visibilitychange",check);window.addEventListener("pageshow",check);check()})();
+(function(){let checking=false;async function check(){if(checking||document.hidden)return;checking=true;try{const u=new URL("./build.json",location.href);u.searchParams.set("t",Date.now());const r=await fetch(u,{cache:"no-store"});if(!r.ok)return;const v=await r.json();if(v.version>75){const b=document.getElementById("refresh34");if(b){b.textContent="Update available";b.style.background="#b20710"}}}catch(e){}finally{checking=false}}document.addEventListener("visibilitychange",check);window.addEventListener("pageshow",check);check()})();
 </script><style>#accounts40{display:inline-block!important;margin:6px;font-size:12px;background:#303030}</style><style>#accounts40,#guestMode39{display:none!important}</style></body></html>
