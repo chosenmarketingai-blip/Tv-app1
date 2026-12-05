@@ -39,6 +39,38 @@ def candidates(k,t,y,typ):
             j=api("https://en.wikipedia.org/w/api.php",{"action":"query","titles":catalog["wikipedia"][k],"redirects":1,"prop":"pageimages","piprop":"thumbnail","pilicense":"any","pithumbsize":500,"format":"json"})
             p=next(iter(j["query"]["pages"].values()));yield p.get("thumbnail",{}).get("source"),"Wikipedia"
         except Exception:pass
+    # Wikidata matches film title and publication year; artwork must be a portrait.
+    if typ!="Series":
+        try:
+            query='SELECT ?item ?image ?date WHERE { ?item rdfs:label '+json.dumps(t)+'@en; wdt:P31/wdt:P279* wd:Q11424; wdt:P577 ?date; wdt:P18 ?image. FILTER(YEAR(?date) = '+str(y)+') } LIMIT 8'
+            j=api("https://query.wikidata.org/sparql",{"query":query,"format":"json"})
+            for row in j.get("results",{}).get("bindings",[]):
+                yield row["image"]["value"].replace("http://","https://",1),"Wikidata"
+        except Exception:pass
+        try:
+            pages=[t+" ("+str(y)+" film)",t+" (film)",t]
+            if k in catalog.get("wikipedia",{}):pages.insert(0,catalog["wikipedia"][k])
+            for title in dict.fromkeys(pages):
+                j=api("https://en.wikipedia.org/w/api.php",{"action":"query","titles":title,"redirects":1,"prop":"pageimages|extracts","exintro":1,"explaintext":1,"piprop":"thumbnail","pilicense":"any","pithumbsize":500,"format":"json"})
+                p=next(iter(j["query"]["pages"].values()))
+                intro=p.get("extract","")
+                if str(y) not in intro or not re.search(r'\b(film|movie)\b',intro,re.I):continue
+                yield p.get("thumbnail",{}).get("source"),"Wikipedia"
+        except Exception:pass
+    if typ!="Movies":
+        aliases={"Father Brown (1974)":"Father Brown","Bizarre Foods With Andrew Zimmern":"Bizarre Foods with Andrew Zimmern","America's Test Kitchen":"America's Test Kitchen","Anthony Bourdain: A Cook's Tour":"A Cook's Tour"}
+        try:
+            name=aliases.get(t,t)
+            rows=api("https://api.tvmaze.com/search/shows",{"q":name})
+            exact=[x["show"] for x in rows if norm(x["show"]["name"])==norm(name) and (x["show"].get("image") or {}).get("original")]
+            # Season-year catalog entries may postdate the series premiere.
+            if len(exact)==1 and int((exact[0].get("premiered") or "9999")[:4])<=y:
+                yield exact[0]["image"]["original"],"TVmaze (unique exact series title)"
+        except Exception:pass
+    # Existing provider-supplied catalog artwork, validated before saving.
+    for m in re.finditer(r'\["([^"\n]+)"\s*,\s*"[^"\n]+"\s*,\s*(19\d\d|20\d\d)\s*,\s*"#[^"]+"\s*,\s*"Movies"\s*,\s*"[^"]+"\s*,\s*"[^"]+"\s*,\s*"(https://[^"]+)"\]',html):
+        if m[1]==t and int(m[2])==y:yield m[3],"Existing provider artwork"
+
 out=root/"posters";out.mkdir(exist_ok=True)
 posters=catalog.setdefault("posters",{})
 sources=catalog.setdefault("sources",{})
@@ -63,7 +95,7 @@ def work(item):
         except Exception:continue
     return k,None,None,"No validated portrait found"
 missing=[]
-with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
     for k,path,source,error in pool.map(work,entries.items()):
         if path:posters[k]=path;sources[k]=source;print("SAVED",k,path,flush=True)
         else:missing.append(k);print("MISSING",k,flush=True)
