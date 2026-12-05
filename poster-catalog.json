@@ -229,7 +229,27 @@
     "Valley of the Lanterns|2018": "posters/valley-of-the-lanterns-2018-8fff8e1a.jpg",
     "Underdogs|2013": "posters/underdogs-2013-49fcdfc8.jpg",
     "Space Pups|2023": "posters/space-pups-2023-8717cfe2.jpg",
-    "Horse Camp: A Treasure Tail|2023": "posters/horse-camp-a-treasure-tail-2023-e7c284ed.jpg"
+    "Horse Camp: A Treasure Tail|2023": "posters/horse-camp-a-treasure-tail-2023-e7c284ed.jpg",
+    "Charade|1963": "posters/charade-1963-decca3e5.jpg",
+    "A Magical Journey|2019": "posters/a-magical-journey-2019-e9801242.jpg",
+    "The Dirt Bike Kid|1985": "posters/the-dirt-bike-kid-1985-a70a8fea.jpg",
+    "In His Father's Shoes|1997": "posters/in-his-father-s-shoes-1997-865b4d40.jpg",
+    "Space Dogs: Adventure to the Moon|2016": "posters/space-dogs-adventure-to-the-moon-2016-395e0230.jpg",
+    "Cats|2018": "posters/cats-2018-c5ffdb7f.jpg",
+    "Dino King: Journey to Fire Mountain|2018": "posters/dino-king-journey-to-fire-mountain-2018-d2f3e608.jpg",
+    "The Storyteller|2018": "posters/the-storyteller-2018-86d6b99e.jpg",
+    "To the Beat! Back 2 School|2020": "posters/to-the-beat-back-2-school-2020-8aacef17.jpg",
+    "A Sunday Horse|2016": "posters/a-sunday-horse-2016-a8b2ccb8.jpg",
+    "Never Quit|2015": "posters/never-quit-2015-2bb0f76d.jpg",
+    "Everyday Miracles|2015": "posters/everyday-miracles-2015-fa530bce.jpg",
+    "Dance Rivals|2024": "posters/dance-rivals-2024-acc461cf.jpg",
+    "Throwback Holiday|2018": "posters/throwback-holiday-2018-a7e0d826.jpg",
+    "Maybe I'm Fine|2020": "posters/maybe-i-m-fine-2020-02f7ce63.jpg",
+    "Pretty Outrageous|2017": "posters/pretty-outrageous-2017-4fb3f467.jpg",
+    "Camp Cool Kids|2017": "posters/camp-cool-kids-2017-c7ff0942.jpg",
+    "Elf-Man|2012": "posters/elf-man-2012-3e04962a.jpg",
+    "Santa's Boot Camp|2016": "posters/santa-s-boot-camp-2016-e093ceda.jpg",
+    "Izzie's Way Home|2015": "posters/izzie-s-way-home-2015-9c8ffd32.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -1125,6 +1145,106 @@
       "provider": "JustWatch title-page full-size portrait",
       "url": "https://images.justwatch.com/poster/305706078/s718/horse-camp-a-treasure-tail.jpg",
       "page": "https://www.justwatch.com/us/movie/horse-camp-a-treasure-tail"
+    },
+    "Charade|1963": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/ALPZIUQ5XhZSYw==/a26b5455-5ca0-4f21-bf9b-c703418cee18/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/682992/charade"
+    },
+    "A Magical Journey|2019": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/s24g3VZUQ1Yb9A==/0a86e14e-3310-4803-ab17-0414583d4b22/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100022609/a-magical-journey"
+    },
+    "The Dirt Bike Kid|1985": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/hoqBavBeSPghjQ==/8efe8a84-a541-488c-a82f-3c122b8d4792/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/465161/the-dirt-bike-kid"
+    },
+    "In His Father's Shoes|1997": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/7xSBxawjmmwcIA==/9d730653-4ecf-4081-93bf-f04539f11739/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/502719/in-his-father-s-shoes"
+    },
+    "Space Dogs: Adventure to the Moon|2016": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/2Jjc2Work2hMJA==/b5be8995-66ec-409c-ae88-881364452e33/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/566751/space-dogs-adventure-to-the-moon"
+    },
+    "Cats|2018": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/zySUme2jwlq5SQ==/a5684c25-b79e-4909-8ce5-5f9da27cd001/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100029082/cats"
+    },
+    "Dino King: Journey to Fire Mountain|2018": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Mmthj10wLk3pFQ==/69647391-95b2-41f0-80e5-e6fe8b500135/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100017286/dino-king-journey-to-fire-mountain"
+    },
+    "The Storyteller|2018": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/VT3pRcM9E_e7Lw==/e8f247f9-26c9-459b-8c7e-4b8d787e3918/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/466665/the-storyteller"
+    },
+    "To the Beat! Back 2 School|2020": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/vHE3U7-RkyJFSg==/2d97699d-64c4-4be1-8666-3f368bee6fd8/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/638180/to-the-beat-back-2-school"
+    },
+    "A Sunday Horse|2016": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/gon3QhhgpkvF1A==/2bad80fa-8bdf-4d0e-84bb-183b1e9f0c86/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100011773/a-sunday-horse"
+    },
+    "Never Quit|2015": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/GMlzxstPmAYvRw==/2f38a91f-69f9-4b2b-958f-22ca33cfd05a/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/528990/never-quit"
+    },
+    "Everyday Miracles|2015": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/e1Tpd8hBHe6ycw==/a68a4a28-831b-4f57-92a4-40f9798b73c7/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/666240/everyday-miracles"
+    },
+    "Dance Rivals|2024": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/gFCz5Oeie0vMxQ==/aa65be53-4304-4df8-84cc-e2cac6cd898f/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100031043/dance-rivals"
+    },
+    "Throwback Holiday|2018": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/AAj4unYlLhCiLQ==/3a31dd2a-6e70-4ada-a9f6-4289de5d734c/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/465942/throwback-holiday"
+    },
+    "Maybe I'm Fine|2020": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/MoQcaPATuHgGaA==/936038b1-ba7c-40cd-9fd7-5dfc787ef90d/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/595664/maybe-i-m-fine"
+    },
+    "Pretty Outrageous|2017": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/xf3ZJSAXU6YqTQ==/066b107b-4c01-45e1-8f5f-eabceeb1d99b/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/466316/pretty-outrageous"
+    },
+    "Camp Cool Kids|2017": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/TQz8jsQbsRGW4w==/c2a49547-0607-4c97-a9aa-a9446dac7ae4/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/573632/camp-cool-kids"
+    },
+    "Elf-Man|2012": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Q8rF8M5fhgXqKg==/7b493e6d-d806-4bd2-9f12-8c0246f3088b/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/531302/elf-man"
+    },
+    "Santa's Boot Camp|2016": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/rfvtkqAvUF3ATg==/b3cea407-ce38-48c8-bb53-7e4f2f660d1b/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/553665/santa-s-boot-camp"
+    },
+    "Izzie's Way Home|2015": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/frvk5R_lnkx3iQ==/9981f66e-d5ee-4e4f-8154-e182ea62bf64/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/451130/izzie-s-way-home"
     }
   },
   "missing": [
