@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "policy": "Portrait artwork only; video thumbnails must never populate poster storage.",
+  "wikipedia": {
+    "The Ultimate Life|2013": "The Ultimate Life",
+    "The Ultimate Gift|2006": "The Ultimate Gift (film)",
+    "The Librarian: Quest for the Spear|2004": "The Librarian: Quest for the Spear",
+    "The Librarian: Return to King Solomon's Mines|2006": "The Librarian: Return to King Solomon's Mines",
+    "Flyboys|2006": "Flyboys (film)",
+    "Silent Night|2002": "Silent Night (2002 film)",
+    "Zulu|1964": "Zulu (1964 film)",
+    "Bob the Butler|2005": "Bob the Butler",
+    "Collide|2016": "Collide (2016 film)",
+    "The Yearling|1994": "The Yearling (1994 film)",
+    "Frontier|2018": "Frontier (2018 film)"
+  },
+  "posters": {}
+}
