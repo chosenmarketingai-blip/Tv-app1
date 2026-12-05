@@ -74,7 +74,41 @@
     "The Imitation Game|2014": "posters/the-imitation-game-2014-ede0e683.jpg",
     "Gifted|2017": "posters/gifted-2017-9231804a.jpg",
     "The Magnificent Seven|2016": "posters/the-magnificent-seven-2016-adcfd356.jpg",
-    "The Spy Next Door|2010": "posters/the-spy-next-door-2010-e58b4d02.jpg"
+    "The Spy Next Door|2010": "posters/the-spy-next-door-2010-e58b4d02.jpg",
+    "Spy Kids 4: All the Time in the World|2011": "posters/spy-kids-4-all-the-time-in-the-world-2011-93046529.jpg",
+    "Max|2015": "posters/max-2015-93466be9.jpg",
+    "Labyrinth|1986": "posters/labyrinth-1986-571817fb.jpg",
+    "Agent Cody Banks|2003": "posters/agent-cody-banks-2003-7e721274.jpg",
+    "Air Bud|1997": "posters/air-bud-1997-f3c013cb.jpg",
+    "Leverage: Redemption|2021": "posters/leverage-redemption-2021-8146ef84.jpg",
+    "The Ark|2023": "posters/the-ark-2023-e8d160fa.jpg",
+    "Almost Paradise|2020": "posters/almost-paradise-2020-f76ffd55.jpg",
+    "The Prisoner|1967": "posters/the-prisoner-1967-5b68cb50.jpg",
+    "Space: 1999|1975": "posters/space-1999-1975-c30220b5.jpg",
+    "Farscape|1999": "posters/farscape-1999-207c30bf.jpg",
+    "Robin of Sherwood|1984": "posters/robin-of-sherwood-1984-08d9e159.jpg",
+    "The Outpost|2018": "posters/the-outpost-2018-e76d1d45.jpg",
+    "The Librarians: The Next Chapter|2025": "posters/the-librarians-the-next-chapter-2025-4107ff4e.jpg",
+    "Stumptown|2019": "posters/stumptown-2019-02f582b7.jpg",
+    "Nikita|2010": "posters/nikita-2010-65cde4c0.jpg",
+    "Flashpoint|2008": "posters/flashpoint-2008-3164457a.jpg",
+    "Everybody Hates Chris|2005": "posters/everybody-hates-chris-2005-9c590362.jpg",
+    "The Bernie Mac Show|2001": "posters/the-bernie-mac-show-2001-ace394ab.jpg",
+    "White Collar|2009": "posters/white-collar-2009-fe038d61.jpg",
+    "Burn Notice|2007": "posters/burn-notice-2007-0535c55b.jpg",
+    "Psych|2006": "posters/psych-2006-5f9e31d7.jpg",
+    "Monk|2002": "posters/monk-2002-83a2fda9.jpg",
+    "Castle|2009": "posters/castle-2009-d32396a8.jpg",
+    "Lie to Me|2009": "posters/lie-to-me-2009-6e8d2600.jpg",
+    "Empire|2015": "posters/empire-2015-2e095cc4.jpg",
+    "The Neighborhood|2018": "posters/the-neighborhood-2018-e0e461c1.jpg",
+    "Murdoch Mysteries|2008": "posters/murdoch-mysteries-2008-5c7b8c2a.jpg",
+    "21 Jump Street|1987": "posters/21-jump-street-1987-34419d8a.jpg",
+    "Republic of Doyle|2010": "posters/republic-of-doyle-2010-a7b0b551.jpg",
+    "Saving Hope|2012": "posters/saving-hope-2012-c0c40deb.jpg",
+    "Being Erica|2009": "posters/being-erica-2009-795e6b2b.jpg",
+    "Doc Martin|2004": "posters/doc-martin-2004-2b8d991e.jpg",
+    "McLeod's Daughters|2001": "posters/mcleod-s-daughters-2001-106e9312.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -316,23 +350,181 @@
     "The Spy Next Door|2010": {
       "provider": "Wikipedia",
       "url": "https://upload.wikimedia.org/wikipedia/en/6/6d/Spy_next_door_ver2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Spy Kids 4: All the Time in the World|2011": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Spy_Kids_in_4D_-_All_the_Time_in_the_World_official_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Max|2015": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/d9/Max_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Labyrinth|1986": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/6b/Labyrinth_ver2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Agent Cody Banks|2003": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/Agent_Cody_Banks_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Air Bud|1997": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/2b/Air_bud_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Leverage: Redemption|2021": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/564/1412473.jpg"
+    },
+    "The Ark|2023": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/630/1575499.jpg"
+    },
+    "Almost Paradise|2020": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/464/1162294.jpg"
+    },
+    "The Prisoner|1967": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/3/9292.jpg"
+    },
+    "Space: 1999|1975": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/23/58465.jpg"
+    },
+    "Farscape|1999": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/3/7531.jpg"
+    },
+    "Robin of Sherwood|1984": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/9/22953.jpg"
+    },
+    "The Outpost|2018": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/362/905636.jpg"
+    },
+    "The Librarians: The Next Chapter|2025": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/635/1588198.jpg"
+    },
+    "Stumptown|2019": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/486/1215698.jpg"
+    },
+    "Nikita|2010": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/545/1362913.jpg"
+    },
+    "Flashpoint|2008": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/404/1012469.jpg"
+    },
+    "Everybody Hates Chris|2005": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/5/14969.jpg"
+    },
+    "The Bernie Mac Show|2001": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/25/64590.jpg"
+    },
+    "White Collar|2009": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/2/5238.jpg"
+    },
+    "Burn Notice|2007": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/5/14749.jpg"
+    },
+    "Psych|2006": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/4/11255.jpg"
+    },
+    "Monk|2002": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/4/11451.jpg"
+    },
+    "Castle|2009": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/13/34761.jpg"
+    },
+    "Lie to Me|2009": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/4/11275.jpg"
+    },
+    "Empire|2015": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/217/544852.jpg"
+    },
+    "The Neighborhood|2018": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/594/1487301.jpg"
+    },
+    "Murdoch Mysteries|2008": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610487.jpg"
+    },
+    "21 Jump Street|1987": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/6/16974.jpg"
+    },
+    "Republic of Doyle|2010": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/20/51778.jpg"
+    },
+    "Saving Hope|2012": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/91/229823.jpg"
+    },
+    "Being Erica|2009": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/6/15912.jpg"
+    },
+    "Doc Martin|2004": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/423/1058629.jpg"
+    },
+    "McLeod's Daughters|2001": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/635/1588099.jpg"
     }
   },
   "missing": [
-    "Agent Cody Banks|2003",
+    "Air Bud: Seventh Inning Fetch|2002",
+    "Air Bud: Spikes Back|2003",
+    "Air Bud: World Pup|2000",
+    "Air Buddies|2006",
+    "Chestnut: Hero of Central Park|2004",
+    "Déjà Vu|2006",
+    "Eagle Eye|2008",
     "Eyes for the Job|2017",
     "Father Brown (1974)|1974",
     "Frontier|2018",
+    "Gone in 60 Seconds|2000",
     "Goodtaste with Tanji|2016",
-    "Labyrinth|1986",
+    "Horse Camp: A Treasure Tail|2023",
+    "Jack Reacher|2012",
+    "Jack and the Beanstalk|2009",
+    "Khumba|2013",
+    "MVP: Most Valuable Primate|2000",
     "MasterChef|2024",
-    "Max|2015",
+    "Need for Speed|2014",
     "Rachael Ray's Italian Dream Home|2024",
-    "Spy Kids 4: All the Time in the World|2011",
+    "Rescue Dawn|2006",
+    "Space Pups|2023",
+    "Tad: The Lost Explorer|2012",
     "The Chosen|2017",
     "The Chosen|2019",
+    "The Librarian: Curse of the Judas Chalice|2008",
+    "The Tourist|2010",
     "The Ultimate Gift|2006",
     "The Ultimate Life|2013",
+    "The Waterboy|1998",
+    "Three Wishes for Cinderella|2021",
+    "Underdogs|2013",
+    "Valley of the Lanterns|2018",
+    "Venomous|2002",
+    "Walking Tall|2004",
+    "Wiener Dog Nationals|2013",
     "Zulu|1964"
   ]
 }
