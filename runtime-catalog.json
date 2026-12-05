@@ -1842,5 +1842,201 @@
     "type": "Series",
     "artwork": null,
     "embedded": true
+  },
+  {
+    "title": "Santa Baby",
+    "year": 2006,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Super Bear",
+    "year": 2020,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Elle: A Modern Cinderella Story",
+    "year": 2010,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "All Roads Lead Home",
+    "year": 2008,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "A Prince for Christmas",
+    "year": 2015,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "A Song for Christmas",
+    "year": 2017,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "A Tooth Fairy Tale",
+    "year": 2025,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Cool Dog",
+    "year": 2010,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Christmas Cupcakes",
+    "year": 2019,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Golden Winter",
+    "year": 2012,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Jumbo",
+    "year": 2019,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Animal Farm",
+    "year": 1999,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "A Very Corgi Christmas",
+    "year": 2019,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "A Storybook Christmas",
+    "year": 2019,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "A Christmas Hero",
+    "year": 2020,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Christmas Story",
+    "year": 2008,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "20,000 Leagues Under the Sea",
+    "year": 1997,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Velveteen Rabbit",
+    "year": 2009,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Air Bud: Golden Receiver",
+    "year": 1998,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "MVP 2: Most Vertical Primate",
+    "year": 2001,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Rifleman",
+    "year": 1958,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Lone Ranger",
+    "year": 1949,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Carol Burnett Show",
+    "year": 1967,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Mr. Bean",
+    "year": 1990,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Sabrina: The Animated Series",
+    "year": 1999,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Adventures of Sonic the Hedgehog",
+    "year": 1993,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Unsolved Mysteries with Robert Stack",
+    "year": 1987,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Wild Kratts",
+    "year": 2011,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
   }
 ]

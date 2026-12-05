@@ -261,7 +261,35 @@
     "Return to Lonesome Dove|1993": "posters/return-to-lonesome-dove-1993-f8a1ca76.jpg",
     "The Pilgrim's Progress|2019": "posters/the-pilgrim-s-progress-2019-0745ec18.jpg",
     "Superbook|2011": "posters/superbook-2011-603a2951.jpg",
-    "Nature|1982": "posters/nature-1982-8aa176f9.jpg"
+    "Nature|1982": "posters/nature-1982-8aa176f9.jpg",
+    "Santa Baby|2006": "posters/santa-baby-2006-3ca06ada.jpg",
+    "Super Bear|2020": "posters/super-bear-2020-6ad5ce6a.jpg",
+    "Elle: A Modern Cinderella Story|2010": "posters/elle-a-modern-cinderella-story-2010-6cb8922e.jpg",
+    "All Roads Lead Home|2008": "posters/all-roads-lead-home-2008-faeae665.jpg",
+    "A Prince for Christmas|2015": "posters/a-prince-for-christmas-2015-240923f7.jpg",
+    "A Song for Christmas|2017": "posters/a-song-for-christmas-2017-713fd8b9.jpg",
+    "A Tooth Fairy Tale|2025": "posters/a-tooth-fairy-tale-2025-3cb51372.jpg",
+    "Cool Dog|2010": "posters/cool-dog-2010-4c7f4ad2.jpg",
+    "Christmas Cupcakes|2019": "posters/christmas-cupcakes-2019-e85a7973.jpg",
+    "Golden Winter|2012": "posters/golden-winter-2012-5f8a437b.jpg",
+    "Jumbo|2019": "posters/jumbo-2019-61e31f28.jpg",
+    "Animal Farm|1999": "posters/animal-farm-1999-41a1e298.jpg",
+    "A Very Corgi Christmas|2019": "posters/a-very-corgi-christmas-2019-c04f5b70.jpg",
+    "A Storybook Christmas|2019": "posters/a-storybook-christmas-2019-6057c9b8.jpg",
+    "A Christmas Hero|2020": "posters/a-christmas-hero-2020-67dfabb1.jpg",
+    "Christmas Story|2008": "posters/christmas-story-2008-dca5acb4.jpg",
+    "20,000 Leagues Under the Sea|1997": "posters/20-000-leagues-under-the-sea-1997-56b270a6.jpg",
+    "The Velveteen Rabbit|2009": "posters/the-velveteen-rabbit-2009-e5e71bab.jpg",
+    "Air Bud: Golden Receiver|1998": "posters/air-bud-golden-receiver-1998-c80701e5.jpg",
+    "MVP 2: Most Vertical Primate|2001": "posters/mvp-2-most-vertical-primate-2001-fed70b59.jpg",
+    "The Rifleman|1958": "posters/the-rifleman-1958-8911d462.jpg",
+    "The Lone Ranger|1949": "posters/the-lone-ranger-1949-d7c458a0.jpg",
+    "The Carol Burnett Show|1967": "posters/the-carol-burnett-show-1967-74c9901e.jpg",
+    "Mr. Bean|1990": "posters/mr-bean-1990-d843ba26.jpg",
+    "Sabrina: The Animated Series|1999": "posters/sabrina-the-animated-series-1999-c76e5867.jpg",
+    "Adventures of Sonic the Hedgehog|1993": "posters/adventures-of-sonic-the-hedgehog-1993-098b42c4.jpg",
+    "Unsolved Mysteries with Robert Stack|1987": "posters/unsolved-mysteries-with-robert-stack-1987-d72d2f07.jpg",
+    "Wild Kratts|2011": "posters/wild-kratts-2011-e8e645d2.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -1317,6 +1345,146 @@
       "provider": "TVmaze original portrait artwork",
       "url": "https://static.tvmaze.com/uploads/images/original_untouched/614/1537388.jpg",
       "page": "https://www.tvmaze.com/shows/3330/nature"
+    },
+    "Santa Baby|2006": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/e6FXWapzZ2d0Rg==/4705a81b-e76c-4c6a-9a8f-3c16f45c0d0f/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100021171/santa-baby"
+    },
+    "Super Bear|2020": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/MEzaQgfB7bZ5rw==/74decfaa-44ed-4b9e-a83f-e444f2ae065a/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/556995/super-bear"
+    },
+    "Elle: A Modern Cinderella Story|2010": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/-6mK6dv2h737yg==/0a302e7e-dcea-4ab4-88a9-e20843b005f2/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/535464/elle-a-modern-cinderella-tale"
+    },
+    "All Roads Lead Home|2008": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/6cMdd33-aLyesQ==/ad5a42e8-246c-43b8-8c1d-309454199e49/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/525180/all-roads-lead-home"
+    },
+    "A Prince for Christmas|2015": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/LzB2nm8EQEmeeA==/0d901cdb-4493-4245-9212-fa729d628f73/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/464323/a-prince-for-christmas"
+    },
+    "A Song for Christmas|2017": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/BJP_SWfeJkpgyw==/375bf921-d733-41e3-bc7f-ad60b0b10161/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100030680/a-song-for-christmas"
+    },
+    "A Tooth Fairy Tale|2025": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/8nQaQdwbX1ASPQ==/5b021c4e-9422-4e72-ba85-89f7155f3ada/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100042868/a-tooth-fairy-tale"
+    },
+    "Cool Dog|2010": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/XA9s5Z1rB0ybZw==/e455381a-635f-4c5c-8e3d-fb7955d3252c/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100054318/cool-dog"
+    },
+    "Christmas Cupcakes|2019": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/dFAyMrfAFqwstQ==/f60606b5-d779-47c6-a009-5cc9a6809378/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/634428/christmas-cupcakes"
+    },
+    "Golden Winter|2012": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/XbfobH5k3cMwxw==/9b650c81-7e69-4d84-8d7c-12f35cf90d6d/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/373279/golden-winter"
+    },
+    "Jumbo|2019": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/a7t5eyydw6B0PQ==/caa6861a-2908-4db9-89c7-08a521340ff0/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/492432/jumbo"
+    },
+    "Animal Farm|1999": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Bbn5w1AiSATOyw==/a619fbcb-2020-47d5-90b7-1e9f86ce8290/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/502708/animal-farm"
+    },
+    "A Very Corgi Christmas|2019": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/bZ3RfKik_o00NQ==/4218c62a-7547-4724-a305-844ce822ccb0/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100049288/a-very-corgi-christmas"
+    },
+    "A Storybook Christmas|2019": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/9qywZGrCLchN6g==/fd41d818-d820-4bfc-9914-c328edde23d3/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100030676/a-storybook-christmas"
+    },
+    "A Christmas Hero|2020": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/RxXj2xccbHin7A==/1cf1089f-5c22-4cc8-9f58-fdea9a6185ff/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100025500/a-christmas-hero"
+    },
+    "Christmas Story|2008": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/94KDlmMQSo85Hw==/7c97793a-e245-455a-b497-e4b9bb206ced/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/504657/christmas-story"
+    },
+    "20,000 Leagues Under the Sea|1997": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/cDcTybNzhseRCg==/22fd54d3-fa8c-4f3f-9c82-a68994c50d49/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100016715/20-000-leagues-under-the-sea"
+    },
+    "The Velveteen Rabbit|2009": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/nZf-lLra0BMUdg==/c2ec6f04-660f-48e2-90fd-feeb076e2818/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/286595/the-velveteen-rabbit"
+    },
+    "Air Bud: Golden Receiver|1998": {
+      "provider": "JustWatch title-page portrait artwork",
+      "url": "https://images.justwatch.com/poster/157451323/s718/air-bud-golden-receiver.jpg",
+      "page": "https://www.justwatch.com/us/movie/air-bud-golden-receiver"
+    },
+    "MVP 2: Most Vertical Primate|2001": {
+      "provider": "JustWatch title-page portrait artwork",
+      "url": "https://images.justwatch.com/poster/241071874/s718/mvp-most-vertical-primate.jpg",
+      "page": "https://www.justwatch.com/us/movie/mvp-most-vertical-primate"
+    },
+    "The Rifleman|1958": {
+      "provider": "TVmaze original portrait artwork",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/19/48671.jpg",
+      "page": "https://www.tvmaze.com/shows/3877/the-rifleman"
+    },
+    "The Lone Ranger|1949": {
+      "provider": "TVmaze original portrait artwork",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/12/30000.jpg",
+      "page": "https://www.tvmaze.com/shows/2146/the-lone-ranger"
+    },
+    "The Carol Burnett Show|1967": {
+      "provider": "TVmaze original portrait artwork",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/23/59091.jpg",
+      "page": "https://www.tvmaze.com/shows/6057/the-carol-burnett-show"
+    },
+    "Mr. Bean|1990": {
+      "provider": "TVmaze original portrait artwork",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/45/113952.jpg",
+      "page": "https://www.tvmaze.com/shows/1719/mr-bean"
+    },
+    "Sabrina: The Animated Series|1999": {
+      "provider": "TVmaze original portrait artwork",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/63/157931.jpg",
+      "page": "https://www.tvmaze.com/shows/18505/sabrina-the-animated-series"
+    },
+    "Adventures of Sonic the Hedgehog|1993": {
+      "provider": "TVmaze original portrait artwork",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/494/1235088.jpg",
+      "page": "https://www.tvmaze.com/shows/7324/adventures-of-sonic-the-hedgehog"
+    },
+    "Unsolved Mysteries with Robert Stack|1987": {
+      "provider": "TVmaze original portrait artwork",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/21/53051.jpg",
+      "page": "https://www.tvmaze.com/shows/4741/unsolved-mysteries"
+    },
+    "Wild Kratts|2011": {
+      "provider": "TVmaze original portrait artwork",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/32/81100.jpg",
+      "page": "https://www.tvmaze.com/shows/9188/wild-kratts"
     }
   },
   "missing": [
