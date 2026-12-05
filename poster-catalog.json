@@ -258,7 +258,10 @@
     "Lily Dale|1996": "posters/lily-dale-1996-61061c88.jpg",
     "The Temptations|1998": "posters/the-temptations-1998-855253de.jpg",
     "Forensic Files|1996": "posters/forensic-files-1996-35eef674.jpg",
-    "Return to Lonesome Dove|1993": "posters/return-to-lonesome-dove-1993-f8a1ca76.jpg"
+    "Return to Lonesome Dove|1993": "posters/return-to-lonesome-dove-1993-f8a1ca76.jpg",
+    "The Pilgrim's Progress|2019": "posters/the-pilgrim-s-progress-2019-0745ec18.jpg",
+    "Superbook|2011": "posters/superbook-2011-603a2951.jpg",
+    "Nature|1982": "posters/nature-1982-8aa176f9.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -1299,6 +1302,21 @@
       "provider": "Tubi title-page portrait artwork",
       "url": "https://canvas-lb.tubitv.com/opts/0LJQyVICNdmrXg==/8735ce69-96f9-4c5f-a06b-7bf2c007f9f2/CJgDEMcEOgUxLjEuOQ==",
       "page": "https://tubitv.com/series/300001998/return-to-lonesome-dove"
+    },
+    "The Pilgrim's Progress|2019": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/8x-gbIxn11BCTQ==/21a45a4a-904d-400d-9007-bf42551fae00/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/507867/the-pilgrim-s-progress"
+    },
+    "Superbook|2011": {
+      "provider": "TVmaze original portrait artwork",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/119/298627.jpg",
+      "page": "https://www.tvmaze.com/shows/30178/superbook"
+    },
+    "Nature|1982": {
+      "provider": "TVmaze original portrait artwork",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/614/1537388.jpg",
+      "page": "https://www.tvmaze.com/shows/3330/nature"
     }
   },
   "missing": [
