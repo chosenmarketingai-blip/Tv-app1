@@ -1,0 +1,6 @@
+name = "stream-one-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+[vars]
+APPROVED_CHANNEL_IDS = ""
+# Add [[kv_namespaces]] with binding = "CATALOG_CACHE" and your namespace id before deploying.
