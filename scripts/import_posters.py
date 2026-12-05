@@ -15,12 +15,20 @@ for m in re.finditer(r'(?:name|title)\s*:\s*"([^"\n]+)"\s*,\s*year\s*:\s*(19\d\d
     t,y=m.groups(); entries.setdefault(t+"|"+y,(t,int(y),"Series"))
 for k in catalog.get("wikipedia",{}):
     t,y=k.rsplit("|",1);entries[k]=(t,int(y),"Movies")
+runtime_path=root/"runtime-catalog.json"
+runtime_art={}
+if runtime_path.exists():
+    for row in json.loads(runtime_path.read_text()):
+        k=row["title"]+"|"+str(row["year"])
+        entries[k]=(row["title"],row["year"],row["type"])
+        if row.get("artwork"):runtime_art[k]=row["artwork"]
 def get(url):
     req=urllib.request.Request(url,headers={"User-Agent":"StreamOnePosterCatalog/1.0 (personal media catalog; contact via github.com/chosenmarketingai-blip/Tv-app1)","Accept":"*/*"})
     with urllib.request.urlopen(req,timeout=15) as r:return r.read(12000000)
 def api(base,params):return json.loads(get(base+"?"+urllib.parse.urlencode(params)))
 def norm(s):return re.sub(r'[^a-z0-9]','',unicodedata.normalize("NFKD",str(s)).lower())
 def candidates(k,t,y,typ):
+    if k in runtime_art:yield runtime_art[k],"Runtime catalog provider artwork"
     if typ!="Movies":
         try:
             for x in api("https://api.tvmaze.com/search/shows",{"q":t}):
