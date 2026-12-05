@@ -37,7 +37,40 @@
     "Collide|2016": "posters/collide-2016-cf8afd21.jpg",
     "The Yearling|1994": "posters/the-yearling-1994-9ff45694.jpg",
     "Flyboys|2006": "posters/flyboys-2006-d92552c1.jpg",
-    "Bob the Butler|2005": "posters/bob-the-butler-2005-a3c4e1ce.jpg"
+    "Bob the Butler|2005": "posters/bob-the-butler-2005-a3c4e1ce.jpg",
+    "Big Buck Bunny|2008": "posters/big-buck-bunny-2008-1e0e38b9.jpg",
+    "Beachfront Bargain Hunt Renovation|2024": "posters/beachfront-bargain-hunt-renovation-2024-3f8b6490.jpg",
+    "Brother vs. Brother|2023": "posters/brother-vs-brother-2023-08c60478.jpg",
+    "Property Brothers|2019": "posters/property-brothers-2019-739283e5.jpg",
+    "Beachfront Bargain Hunt|2018": "posters/beachfront-bargain-hunt-2018-bd76d0db.jpg",
+    "My Lottery Dream Home|2023": "posters/my-lottery-dream-home-2023-a11b48d3.jpg",
+    "Extreme Homes|2015": "posters/extreme-homes-2015-39640869.jpg",
+    "Grand Designs|2019": "posters/grand-designs-2019-036ce2f7.jpg",
+    "Bizarre Foods With Andrew Zimmern|2017": "posters/bizarre-foods-with-andrew-zimmern-2017-2f5cc12d.jpg",
+    "America's Test Kitchen|2022": "posters/america-s-test-kitchen-2022-e46bf07e.jpg",
+    "Anthony Bourdain: A Cook's Tour|2013": "posters/anthony-bourdain-a-cook-s-tour-2013-703c89f5.jpg",
+    "Food Paradise|2022": "posters/food-paradise-2022-fa0800ba.jpg",
+    "The Maze Runner|2014": "posters/the-maze-runner-2014-c7b95aa6.jpg",
+    "Men in Black|1997": "posters/men-in-black-1997-5d1cf82a.jpg",
+    "The Secret Life of Pets|2016": "posters/the-secret-life-of-pets-2016-ea96fb7b.jpg",
+    "Central Intelligence|2016": "posters/central-intelligence-2016-25afd422.jpg",
+    "The Nut Job|2014": "posters/the-nut-job-2014-c8c38d0e.jpg",
+    "The Addams Family|2019": "posters/the-addams-family-2019-15c45906.jpg",
+    "Open Season 3|2010": "posters/open-season-3-2010-d11b851f.jpg",
+    "16 Wishes|2010": "posters/16-wishes-2010-cec9bcb6.jpg",
+    "The Addams Family 2|2021": "posters/the-addams-family-2-2021-f5263ac3.jpg",
+    "The Ant Bully|2006": "posters/the-ant-bully-2006-a9082dd6.jpg",
+    "Zoom|2006": "posters/zoom-2006-c124ba49.jpg",
+    "The Dark Crystal|1982": "posters/the-dark-crystal-1982-9872f08a.jpg",
+    "Missing Link|2019": "posters/missing-link-2019-17458825.jpg",
+    "Igor|2008": "posters/igor-2008-a37cdcab.jpg",
+    "The Secret of NIMH|1982": "posters/the-secret-of-nimh-1982-148d1cdf.jpg",
+    "The Last Unicorn|1982": "posters/the-last-unicorn-1982-d4edf350.jpg",
+    "The Pirates! Band of Misfits|2012": "posters/the-pirates-band-of-misfits-2012-f73e2205.jpg",
+    "The Pink Panther 2|2009": "posters/the-pink-panther-2-2009-a8e64da2.jpg",
+    "Kong: Skull Island|2017": "posters/kong-skull-island-2017-5b746600.jpg",
+    "Borderlands|2024": "posters/borderlands-2024-5f5d0c30.jpg",
+    "Mr. Deeds|2002": "posters/mr-deeds-2002-d7380048.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -131,60 +164,159 @@
     "Bob the Butler|2005": {
       "provider": "Wikipedia",
       "url": "https://upload.wikimedia.org/wikipedia/en/6/62/Bob_the_Butler_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Big Buck Bunny|2008": {
+      "provider": "Wikidata",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Big%20buck%20bunny%20poster%20big.jpg"
+    },
+    "Beachfront Bargain Hunt Renovation|2024": {
+      "provider": "TVmaze (unique exact series title)",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/438/1095048.jpg"
+    },
+    "Brother vs. Brother|2023": {
+      "provider": "TVmaze (unique exact series title)",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/441/1102814.jpg"
+    },
+    "Property Brothers|2019": {
+      "provider": "TVmaze (unique exact series title)",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/448/1122462.jpg"
+    },
+    "Beachfront Bargain Hunt|2018": {
+      "provider": "TVmaze (unique exact series title)",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/413/1034829.jpg"
+    },
+    "My Lottery Dream Home|2023": {
+      "provider": "TVmaze (unique exact series title)",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/498/1246578.jpg"
+    },
+    "Extreme Homes|2015": {
+      "provider": "TVmaze (unique exact series title)",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/527/1317963.jpg"
+    },
+    "Grand Designs|2019": {
+      "provider": "TVmaze (unique exact series title)",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/591/1478756.jpg"
+    },
+    "Bizarre Foods With Andrew Zimmern|2017": {
+      "provider": "TVmaze (unique exact series title)",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/7/17538.jpg"
+    },
+    "America's Test Kitchen|2022": {
+      "provider": "TVmaze (unique exact series title)",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/641/1603949.jpg"
+    },
+    "Anthony Bourdain: A Cook's Tour|2013": {
+      "provider": "TVmaze (unique exact series title)",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/64/162116.jpg"
+    },
+    "Food Paradise|2022": {
+      "provider": "TVmaze (unique exact series title)",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/51/127724.jpg"
+    },
+    "The Maze Runner|2014": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/6b/The_Maze_Runner_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Men in Black|1997": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/fb/Men_in_Black_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "The Secret Life of Pets|2016": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/64/The_Secret_Life_of_Pets_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Central Intelligence|2016": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/8a/CentralIntelligencePoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "The Nut Job|2014": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/B50faicVAbQL9g==/18476d0b-d892-4bfd-a5f0-9bc9e7a6041d/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Addams Family|2019": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/fy_kLXGxs7JVDA==/51e71f57-289d-44d3-ac57-dbf14fb924fa/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Open Season 3|2010": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/m6iKHGT81kZc4A==/92032a88-d6b1-47a7-a02c-1f9a6a77547c/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "16 Wishes|2010": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/xV5iz4MWSnX0MA==/a83560f8-1605-4713-a887-bd33b261f5ac/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Addams Family 2|2021": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/JF4QX3PccXgdAg==/e8e0a246-6d9a-4b59-8465-052539445316/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Ant Bully|2006": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/8x8DJpwydqTYuQ==/3ed483ef-7952-4c9f-aa44-09c65c0a19cf/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Zoom|2006": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/F-eU2wNbmc7GCg==/bb3c665d-16be-4a16-aa70-0e3df43c55bc/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Dark Crystal|1982": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/5Oy3JHhfxRuoNA==/de9d4a6b-1605-4e92-a8aa-494e0b0ce641/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Missing Link|2019": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/geQmXXVzLAaoKA==/05f7a3bb-df81-4e61-bab4-273fc4a278e4/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Igor|2008": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/EgWuKCaWwEJcMg==/06648237-97d7-4328-8d40-f3efb9e25c30/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Secret of NIMH|1982": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/ISktOqf1x3h4Iw==/189f2e72-2eaf-4937-baeb-4c31a3b1b399/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Last Unicorn|1982": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Qj8rKUulFYqIgA==/d0a95ebf-41cc-4f96-899e-397012b801cb/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Pirates! Band of Misfits|2012": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/vrnCttiJTm7_AQ==/83fe32e4-40c5-4db9-ad35-deffb572cb2a/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Pink Panther 2|2009": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/b8kv1nnjHOQ37w==/758b7918-56e1-42fa-8090-e165f702a326/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Kong: Skull Island|2017": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/hOWcYMwfpPU4nw==/95f89a20-0c95-47e2-98e9-130f874e65b1/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Borderlands|2024": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/cC0QgHY4tnGgKg==/b2c32831-d0c3-4f99-b55c-56efddbaa977/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Mr. Deeds|2002": {
+      "provider": "Existing provider artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/wXcCJiItXTiAGw==/9eacd04d-b207-455c-8929-480b3cdc87a4/CJgDEMcEOgUxLjEuOQ=="
     }
   },
   "missing": [
-    "16 Wishes|2010",
     "Agent Cody Banks|2003",
-    "America's Test Kitchen|2022",
-    "Anthony Bourdain: A Cook's Tour|2013",
-    "Beachfront Bargain Hunt Renovation|2024",
-    "Beachfront Bargain Hunt|2018",
-    "Big Buck Bunny|2008",
-    "Bizarre Foods With Andrew Zimmern|2017",
-    "Borderlands|2024",
-    "Brother vs. Brother|2023",
-    "Central Intelligence|2016",
-    "Extreme Homes|2015",
     "Eyes for the Job|2017",
     "Father Brown (1974)|1974",
-    "Food Paradise|2022",
     "Frontier|2018",
     "Gifted|2017",
     "Goodtaste with Tanji|2016",
-    "Grand Designs|2019",
-    "Igor|2008",
-    "Kong: Skull Island|2017",
     "Labyrinth|1986",
     "MasterChef|2024",
     "Max|2015",
-    "Men in Black|1997",
-    "Missing Link|2019",
-    "Mr. Deeds|2002",
-    "My Lottery Dream Home|2023",
-    "Open Season 3|2010",
-    "Property Brothers|2019",
     "Rachael Ray's Italian Dream Home|2024",
     "Spy Kids 4: All the Time in the World|2011",
-    "The Addams Family 2|2021",
-    "The Addams Family|2019",
-    "The Ant Bully|2006",
     "The Chosen|2017",
     "The Chosen|2019",
-    "The Dark Crystal|1982",
     "The Imitation Game|2014",
-    "The Last Unicorn|1982",
     "The Magnificent Seven|2016",
-    "The Maze Runner|2014",
-    "The Nut Job|2014",
-    "The Pink Panther 2|2009",
-    "The Pirates! Band of Misfits|2012",
-    "The Secret Life of Pets|2016",
-    "The Secret of NIMH|1982",
     "The Spy Next Door|2010",
     "The Ultimate Gift|2006",
     "The Ultimate Life|2013",
-    "Zoom|2006",
     "Zulu|1964"
   ]
 }
