@@ -297,7 +297,9 @@
     "The Dick Van Dyke Show|1961": "posters/the-dick-van-dyke-show-1961-5670edc7.jpg",
     "The Red Green Show|1991": "posters/the-red-green-show-1991-a33b9108.jpg",
     "The Kids in the Hall|1989": "posters/the-kids-in-the-hall-1989-c1fd3ef0.jpg",
-    "The Weird Al Show|1997": "posters/the-weird-al-show-1997-a03c314b.jpg"
+    "The Weird Al Show|1997": "posters/the-weird-al-show-1997-a03c314b.jpg",
+    "Danger Man (Secret Agent)|1960": "posters/danger-man-secret-agent-1960-4e0d31c6.jpg",
+    "Car 54, Where Are You?|1961": "posters/car-54-where-are-you-1961-d2164f38.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -1533,6 +1535,16 @@
       "provider": "Tubi title-page portrait artwork",
       "url": "https://canvas-lb.tubitv.com/opts/_4P0bh9hteypjA==/5a931f5b-39f4-46f0-b4de-27bad0431b24/CJgDEMcEOgUxLjEuOQ==",
       "page": "https://tubitv.com/series/0386/the-weird-al-show"
+    },
+    "Danger Man (Secret Agent)|1960": {
+      "provider": "TVmaze original portrait artwork",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/54/135036.jpg",
+      "page": "https://www.tvmaze.com/shows/16146/danger-man"
+    },
+    "Car 54, Where Are You?|1961": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/71dNKSGJ0_1hKA==/1ab11527-0748-4ce0-9117-23742f6c73cd/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/943/car-54-where-are-you"
     }
   },
   "missing": [
