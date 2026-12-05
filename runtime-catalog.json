@@ -908,5 +908,19 @@
     "type": "Movies",
     "artwork": null,
     "embedded": true
+  },
+  {
+    "title": "Used People",
+    "year": 1992,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Dollmaker",
+    "year": 1984,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
   }
 ]
