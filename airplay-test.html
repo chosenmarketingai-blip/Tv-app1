@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AirPlay test · Stream One</title>
+  <style>
+    :root { color-scheme: dark; font: 100%/1.55 system-ui, sans-serif; background: #080808; color: #fff; }
+    main { max-width: 44rem; margin: auto; padding: 1rem; }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #191919; border-radius: .5rem; }
+    button { margin-top: 1rem; padding: .65rem 1rem; font: inherit; color: #080808; background: #fff; border: 0; border-radius: .35rem; font-weight: 650; }
+    a { color: #fff; }
+    small { color: #c6c6c6; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="./">Back to Stream One</a>
+    <h1>AirPlay test</h1>
+    <p>Tap Play to check the clip on your phone. Then tap AirPlay and choose your Apple TV.</p>
+    <video id="test-video" controls playsinline loop preload="metadata" x-webkit-airplay="allow" src="media/airplay-test.mp4"></video>
+    <button type="button" id="airplay">AirPlay</button>
+    <p id="status" role="status"></p>
+    <small>Excerpt from <a href="https://studio.blender.org/projects/big-buck-bunny/">Big Buck Bunny</a> © 2008 Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Trimmed and re-encoded.</small>
+  </main>
+  <script>
+    const video = document.getElementById("test-video");
+    const status = document.getElementById("status");
+    const mirror = "Use Safari on your iPhone, or choose Screen Mirroring in Control Center.";
+    document.getElementById("airplay").addEventListener("click", async () => {
+      try {
+        if (typeof video.webkitShowPlaybackTargetPicker === "function") {
+          video.webkitShowPlaybackTargetPicker();
+        } else if (typeof video.remote?.prompt === "function") {
+          await video.remote.prompt();
+        } else {
+          status.textContent = mirror;
+        }
+      } catch {
+        status.textContent = mirror;
+      }
+    });
+    video.addEventListener("webkitcurrentplaybacktargetiswirelesschanged", () => {
+      status.textContent = video.webkitCurrentPlaybackTargetIsWireless
+        ? "AirPlay selected. Press Play if the clip is paused."
+        : "AirPlay disconnected.";
+    });
+    video.addEventListener("error", () => {
+      status.textContent = "The test clip could not load on this device.";
+    });
+  </script>
+</body>
+</html>
