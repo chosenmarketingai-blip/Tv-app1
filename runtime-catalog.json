@@ -712,7 +712,7 @@
     "year": 1997,
     "type": "Series",
     "artwork": null,
-    "embedded": false
+    "embedded": true
   },
   {
     "title": "Highway to Heaven",
@@ -1756,6 +1756,69 @@
     "title": "Izzie's Way Home",
     "year": 2015,
     "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Brief Encounter",
+    "year": 1974,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Guilty Until Proven Innocent",
+    "year": 1991,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Izzy & Moe",
+    "year": 1985,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Mole Agent",
+    "year": 2020,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Harlequin: The Waiting Game",
+    "year": 1998,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Lily Dale",
+    "year": 1996,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Temptations",
+    "year": 1998,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Forensic Files",
+    "year": 1996,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Return to Lonesome Dove",
+    "year": 1993,
+    "type": "Series",
     "artwork": null,
     "embedded": true
   }

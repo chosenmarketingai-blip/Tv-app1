@@ -249,7 +249,16 @@
     "Camp Cool Kids|2017": "posters/camp-cool-kids-2017-c7ff0942.jpg",
     "Elf-Man|2012": "posters/elf-man-2012-3e04962a.jpg",
     "Santa's Boot Camp|2016": "posters/santa-s-boot-camp-2016-e093ceda.jpg",
-    "Izzie's Way Home|2015": "posters/izzie-s-way-home-2015-9c8ffd32.jpg"
+    "Izzie's Way Home|2015": "posters/izzie-s-way-home-2015-9c8ffd32.jpg",
+    "Brief Encounter|1974": "posters/brief-encounter-1974-c537f94c.jpg",
+    "Guilty Until Proven Innocent|1991": "posters/guilty-until-proven-innocent-1991-72093aea.jpg",
+    "Izzy & Moe|1985": "posters/izzy-moe-1985-442366eb.jpg",
+    "The Mole Agent|2020": "posters/the-mole-agent-2020-74995eba.jpg",
+    "Harlequin: The Waiting Game|1998": "posters/harlequin-the-waiting-game-1998-806ddf0f.jpg",
+    "Lily Dale|1996": "posters/lily-dale-1996-61061c88.jpg",
+    "The Temptations|1998": "posters/the-temptations-1998-855253de.jpg",
+    "Forensic Files|1996": "posters/forensic-files-1996-35eef674.jpg",
+    "Return to Lonesome Dove|1993": "posters/return-to-lonesome-dove-1993-f8a1ca76.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -1245,6 +1254,51 @@
       "provider": "Tubi title-page portrait artwork",
       "url": "https://canvas-lb.tubitv.com/opts/frvk5R_lnkx3iQ==/9981f66e-d5ee-4e4f-8154-e182ea62bf64/CJgDEMcEOgUxLjEuOQ==",
       "page": "https://tubitv.com/movies/451130/izzie-s-way-home"
+    },
+    "Brief Encounter|1974": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/ylf9zm_M96wbkg==/e005b2d9-36c7-487c-9c09-3cb7d8fc8f82/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/466940/brief-encounter"
+    },
+    "Guilty Until Proven Innocent|1991": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/AoIjZfNbZmiRFQ==/2a85092c-eafe-48b3-82dc-4470d468724e/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100039708/guilty-until-proven-innocent"
+    },
+    "Izzy & Moe|1985": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/5MSUfXQpy3eBPw==/947a7d89-8d34-4683-aa20-e8de892b0f56/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/701355/izzy-moe"
+    },
+    "The Mole Agent|2020": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/kdvt88gmeLr_rA==/62680b76-1fc9-4e26-bdca-24c58b6122a9/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/100008666/the-mole-agent"
+    },
+    "Harlequin: The Waiting Game|1998": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/zpJq5VluUojs2A==/1d2a58bc-7fda-4ebd-bb66-fd609c4147e0/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/449552/harlequin-the-waiting-game"
+    },
+    "Lily Dale|1996": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Qa-CdBUmOZJuvA==/cec7f67c-f568-4181-9a8a-53dfb228ed8d/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/701592/lily-dale"
+    },
+    "The Temptations|1998": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/9aX_TwK4Jq3auQ==/ba0c245e-0e5b-44e7-ad7b-109c7f680ab0/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/300009077/the-temptations"
+    },
+    "Forensic Files|1996": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/pDUifI3RXKbb8w==/d60b5234-fcc2-4577-9ff0-9f1e5aeee645/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/2914/forensic-files"
+    },
+    "Return to Lonesome Dove|1993": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/0LJQyVICNdmrXg==/8735ce69-96f9-4c5f-a06b-7bf2c007f9f2/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/300001998/return-to-lonesome-dove"
     }
   },
   "missing": [
