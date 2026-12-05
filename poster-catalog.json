@@ -318,7 +318,15 @@
     "XIII: The Conspiracy|2008": "posters/xiii-the-conspiracy-2008-8d6148f6.jpg",
     "Beyond|2012": "posters/beyond-2012-76a48355.jpg",
     "A Christmas Karen|2022": "posters/a-christmas-karen-2022-b959ecc5.jpg",
-    "The Family Holiday|2007": "posters/the-family-holiday-2007-a8e25b09.jpg"
+    "The Family Holiday|2007": "posters/the-family-holiday-2007-a8e25b09.jpg",
+    "Ring of Fire|2012": "posters/ring-of-fire-2012-44e701f0.jpg",
+    "Exploding Sun|2013": "posters/exploding-sun-2013-f4ef52de.jpg",
+    "Delete|2013": "posters/delete-2013-ab710d74.jpg",
+    "Answered by Fire|2006": "posters/answered-by-fire-2006-ae24240e.jpg",
+    "The Sasquatch Gang|2006": "posters/the-sasquatch-gang-2006-686dec87.jpg",
+    "End of the World|2013": "posters/end-of-the-world-2013-11089395.jpg",
+    "A Christmas Carol|2000": "posters/a-christmas-carol-2000-ed69b146.jpg",
+    "Christmas with the Prince|2023": "posters/christmas-with-the-prince-2023-c11e065b.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -1659,6 +1667,46 @@
       "provider": "JustWatch title-page full-size portrait",
       "url": "https://images.justwatch.com/poster/348031768/s718/the-family-holiday.jpg",
       "page": "https://www.justwatch.com/us/movie/the-family-holiday"
+    },
+    "Ring of Fire|2012": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/306826899/s718/ring-of-fire.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/ring-of-fire"
+    },
+    "Exploding Sun|2013": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/248394760/s718/exploding-sun.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/exploding-sun"
+    },
+    "Delete|2013": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/114347872/s718/delete.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/delete"
+    },
+    "Answered by Fire|2006": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/180649728/s718/answered-by-fire.jpg",
+      "page": "https://www.justwatch.com/uk/tv-series/answered-by-fire"
+    },
+    "The Sasquatch Gang|2006": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/192138120/s718/the-sasquatch-gang.jpg",
+      "page": "https://www.justwatch.com/us/movie/the-sasquatch-gang"
+    },
+    "End of the World|2013": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/175097442/s718/end-of-the-world-2013.jpg",
+      "page": "https://www.justwatch.com/us/movie/end-of-the-world-2013"
+    },
+    "A Christmas Carol|2000": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/257406234/s718/a-christmas-carol-2000.jpg",
+      "page": "https://www.justwatch.com/us/movie/a-christmas-carol-2000"
+    },
+    "Christmas with the Prince|2023": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/337749941/s718/christmas-with-the-prince.jpg",
+      "page": "https://www.justwatch.com/us/movie/christmas-with-the-prince"
     }
   },
   "missing": [

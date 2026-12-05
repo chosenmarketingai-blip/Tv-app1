@@ -2008,5 +2008,61 @@
     "type": "Movies",
     "artwork": null,
     "embedded": true
+  },
+  {
+    "title": "Ring of Fire",
+    "year": 2012,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Exploding Sun",
+    "year": 2013,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Delete",
+    "year": 2013,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Answered by Fire",
+    "year": 2006,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Sasquatch Gang",
+    "year": 2006,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "End of the World",
+    "year": 2013,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "A Christmas Carol",
+    "year": 2000,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Christmas with the Prince",
+    "year": 2023,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
   }
 ]
