@@ -33,7 +33,11 @@
     "Continuum|2012": "posters/continuum-2012-15cf29e3.jpg",
     "The Librarian: Quest for the Spear|2004": "posters/the-librarian-quest-for-the-spear-2004-81335c05.jpg",
     "The Librarian: Return to King Solomon's Mines|2006": "posters/the-librarian-return-to-king-solomon-s-mines-2006-bb1f424b.jpg",
-    "Silent Night|2002": "posters/silent-night-2002-34b808c0.jpg"
+    "Silent Night|2002": "posters/silent-night-2002-34b808c0.jpg",
+    "Collide|2016": "posters/collide-2016-cf8afd21.jpg",
+    "The Yearling|1994": "posters/the-yearling-1994-9ff45694.jpg",
+    "Flyboys|2006": "posters/flyboys-2006-d92552c1.jpg",
+    "Bob the Butler|2005": "posters/bob-the-butler-2005-a3c4e1ce.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -111,6 +115,22 @@
     "Silent Night|2002": {
       "provider": "Wikipedia",
       "url": "https://upload.wikimedia.org/wikipedia/en/7/7d/Silent_Night_VideoCover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Collide|2016": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/f3/Collide_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "The Yearling|1994": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/3/3b/TheYearling1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Flyboys|2006": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/85/Flyboys_Final1Sheet2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Bob the Butler|2005": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/62/Bob_the_Butler_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   },
   "missing": [
@@ -122,15 +142,12 @@
     "Beachfront Bargain Hunt|2018",
     "Big Buck Bunny|2008",
     "Bizarre Foods With Andrew Zimmern|2017",
-    "Bob the Butler|2005",
     "Borderlands|2024",
     "Brother vs. Brother|2023",
     "Central Intelligence|2016",
-    "Collide|2016",
     "Extreme Homes|2015",
     "Eyes for the Job|2017",
     "Father Brown (1974)|1974",
-    "Flyboys|2006",
     "Food Paradise|2022",
     "Frontier|2018",
     "Gifted|2017",
@@ -167,7 +184,6 @@
     "The Spy Next Door|2010",
     "The Ultimate Gift|2006",
     "The Ultimate Life|2013",
-    "The Yearling|1994",
     "Zoom|2006",
     "Zulu|1964"
   ]
