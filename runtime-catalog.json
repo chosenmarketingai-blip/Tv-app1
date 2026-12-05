@@ -483,13 +483,6 @@
     "embedded": true
   },
   {
-    "title": "This Old House",
-    "year": 1979,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
     "title": "Leverage: Redemption",
     "year": 2021,
     "type": "Series",
@@ -506,20 +499,6 @@
   {
     "title": "Almost Paradise",
     "year": 2020,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
-    "title": "The Prisoner",
-    "year": 1967,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
-    "title": "Space: 1999",
-    "year": 1975,
     "type": "Series",
     "artwork": null,
     "embedded": true
@@ -694,13 +673,6 @@
     "embedded": false
   },
   {
-    "title": "The Saint",
-    "year": 1962,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
     "title": "Lonesome Dove",
     "year": 1989,
     "type": "Series",
@@ -717,13 +689,6 @@
   {
     "title": "Highway to Heaven",
     "year": 1984,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
-    "title": "Father Brown (1974)",
-    "year": 1974,
     "type": "Series",
     "artwork": null,
     "embedded": true
@@ -794,13 +759,6 @@
   {
     "title": "Bob the Butler",
     "year": 2005,
-    "type": "Movies",
-    "artwork": null,
-    "embedded": true
-  },
-  {
-    "title": "Zulu",
-    "year": 1964,
     "type": "Movies",
     "artwork": null,
     "embedded": true
@@ -1340,118 +1298,6 @@
     "embedded": false
   },
   {
-    "title": "Bullitt",
-    "year": 1968,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100012203/bullitt",
-    "embedded": false
-  },
-  {
-    "title": "Dial M For Murder",
-    "year": 1954,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100012205/dial-m-for-murder",
-    "embedded": false
-  },
-  {
-    "title": "Forbidden Planet",
-    "year": 1956,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100012215/forbidden-planet",
-    "embedded": false
-  },
-  {
-    "title": "The Adventures Of Robin Hood",
-    "year": 1938,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100012238/the-adventures-of-robin-hood",
-    "embedded": false
-  },
-  {
-    "title": "Dark Passage",
-    "year": 1947,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100012250/dark-passage",
-    "embedded": false
-  },
-  {
-    "title": "North By Northwest",
-    "year": 1959,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100012522/north-by-northwest",
-    "embedded": false
-  },
-  {
-    "title": "Sergeant York",
-    "year": 1941,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100012551/sergeant-york",
-    "embedded": false
-  },
-  {
-    "title": "Drunken Master",
-    "year": 1978,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100014460/drunken-master",
-    "embedded": false
-  },
-  {
-    "title": "Guess Who's Coming to Dinner",
-    "year": 1967,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100022158/guess-who-s-coming-to-dinner",
-    "embedded": false
-  },
-  {
-    "title": "Ben-Hur",
-    "year": 1959,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100028628/ben-hur",
-    "embedded": false
-  },
-  {
-    "title": "Mr. Smith Goes to Washington",
-    "year": 1939,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100039102/mr-smith-goes-to-washington",
-    "embedded": false
-  },
-  {
-    "title": "Battle of the Bulge",
-    "year": 1965,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100042094/battle-of-the-bulge",
-    "embedded": false
-  },
-  {
-    "title": "Seven Samurai",
-    "year": 1954,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100051686/seven-samurai",
-    "embedded": false
-  },
-  {
-    "title": "The Golden Hawk",
-    "year": 1952,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/100064512/the-golden-hawk",
-    "embedded": false
-  },
-  {
     "title": "Godzilla 2000",
     "year": 1999,
     "type": "Movies",
@@ -1473,14 +1319,6 @@
     "type": "Movies",
     "artwork": null,
     "source": "https://tubitv.com/movies/310141/lone-wolf-mcquade",
-    "embedded": false
-  },
-  {
-    "title": "12 Angry Men",
-    "year": 1957,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/310154/12-angry-men",
     "embedded": false
   },
   {
@@ -1588,14 +1426,6 @@
     "embedded": false
   },
   {
-    "title": "Jason and the Argonauts",
-    "year": 1963,
-    "type": "Movies",
-    "artwork": null,
-    "source": "https://tubitv.com/movies/674726/jason-and-the-argonauts",
-    "embedded": false
-  },
-  {
     "title": "Source Code",
     "year": 2011,
     "type": "Movies",
@@ -1618,13 +1448,6 @@
     "artwork": null,
     "source": "https://tubitv.com/series/300019069/the-batman",
     "embedded": false
-  },
-  {
-    "title": "Charade",
-    "year": 1963,
-    "type": "Movies",
-    "artwork": null,
-    "embedded": true
   },
   {
     "title": "A Magical Journey",
@@ -1755,13 +1578,6 @@
   {
     "title": "Izzie's Way Home",
     "year": 2015,
-    "type": "Movies",
-    "artwork": null,
-    "embedded": true
-  },
-  {
-    "title": "Brief Encounter",
-    "year": 1974,
     "type": "Movies",
     "artwork": null,
     "embedded": true
@@ -1984,27 +1800,6 @@
     "embedded": true
   },
   {
-    "title": "The Rifleman",
-    "year": 1958,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
-    "title": "The Lone Ranger",
-    "year": 1949,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
-    "title": "The Carol Burnett Show",
-    "year": 1967,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
     "title": "Mr. Bean",
     "year": 1990,
     "type": "Series",
@@ -2061,20 +1856,6 @@
     "embedded": true
   },
   {
-    "title": "Sherlock Holmes",
-    "year": 1954,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
-    "title": "The Dick Van Dyke Show",
-    "year": 1961,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
     "title": "The Red Green Show",
     "year": 1991,
     "type": "Series",
@@ -2091,20 +1872,6 @@
   {
     "title": "The Weird Al Show",
     "year": 1997,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
-    "title": "Danger Man (Secret Agent)",
-    "year": 1960,
-    "type": "Series",
-    "artwork": null,
-    "embedded": true
-  },
-  {
-    "title": "Car 54, Where Are You?",
-    "year": 1961,
     "type": "Series",
     "artwork": null,
     "embedded": true
