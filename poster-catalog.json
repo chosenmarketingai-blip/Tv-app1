@@ -14,5 +14,161 @@
     "The Yearling|1994": "The Yearling (1994 film)",
     "Frontier|2018": "Frontier (2018 film)"
   },
-  "posters": {}
+  "posters": {
+    "Heartland|2007": "posters/heartland-2007-ecbb8da5.jpg",
+    "Leverage|2008": "posters/leverage-2008-492dc57e.jpg",
+    "Merlin|2008": "posters/merlin-2008-94a86c76.jpg",
+    "The Librarians|2014": "posters/the-librarians-2014-434b4f12.jpg",
+    "Captain Simian & the Space Monkeys|1996": "posters/captain-simian-the-space-monkeys-1996-1ae4becb.jpg",
+    "Married to Real Estate|2023": "posters/married-to-real-estate-2023-57e2cc86.jpg",
+    "My Kitchen Rules|2017": "posters/my-kitchen-rules-2017-94675d1c.jpg",
+    "Midsomer Murders|1997": "posters/midsomer-murders-1997-a6ca0c7e.jpg",
+    "ALF|1986": "posters/alf-1986-8ea3ff6b.jpg",
+    "This Old House|1979": "posters/this-old-house-1979-c2f7307b.jpg",
+    "CAT. 8|2013": "posters/cat-8-2013-3d927bae.jpg",
+    "Jack and the Beanstalk: The Real Story|2001": "posters/jack-and-the-beanstalk-the-real-story-2001-e2edbe08.jpg",
+    "The Saint|1962": "posters/the-saint-1962-a58ea04f.jpg",
+    "Lonesome Dove|1989": "posters/lonesome-dove-1989-42508510.jpg",
+    "Highway to Heaven|1984": "posters/highway-to-heaven-1984-0858e166.jpg",
+    "Continuum|2012": "posters/continuum-2012-15cf29e3.jpg",
+    "The Librarian: Quest for the Spear|2004": "posters/the-librarian-quest-for-the-spear-2004-81335c05.jpg",
+    "The Librarian: Return to King Solomon's Mines|2006": "posters/the-librarian-return-to-king-solomon-s-mines-2006-bb1f424b.jpg",
+    "Silent Night|2002": "posters/silent-night-2002-34b808c0.jpg"
+  },
+  "sources": {
+    "Heartland|2007": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610561.jpg"
+    },
+    "Leverage|2008": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/125/313702.jpg"
+    },
+    "Merlin|2008": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/444/1110069.jpg"
+    },
+    "The Librarians|2014": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/135/338167.jpg"
+    },
+    "Captain Simian & the Space Monkeys|1996": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/263/657725.jpg"
+    },
+    "Married to Real Estate|2023": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/559/1398333.jpg"
+    },
+    "My Kitchen Rules|2017": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/112/280091.jpg"
+    },
+    "Midsomer Murders|1997": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/603/1508988.jpg"
+    },
+    "ALF|1986": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/6/15848.jpg"
+    },
+    "This Old House|1979": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/625/1563395.jpg"
+    },
+    "CAT. 8|2013": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/70/176872.jpg"
+    },
+    "Jack and the Beanstalk: The Real Story|2001": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/292/730983.jpg"
+    },
+    "The Saint|1962": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/19/48675.jpg"
+    },
+    "Lonesome Dove|1989": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/28/72029.jpg"
+    },
+    "Highway to Heaven|1984": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/635/1589524.jpg"
+    },
+    "Continuum|2012": {
+      "provider": "TVmaze",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/0/184.jpg"
+    },
+    "The Librarian: Quest for the Spear|2004": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Affiche_Librarian_Quest_for_the_Spear_2004_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "The Librarian: Return to King Solomon's Mines|2006": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/fe/The_Librarian-_Return_to_King_Solomon%27s_Mines.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Silent Night|2002": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/7/7d/Silent_Night_VideoCover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    }
+  },
+  "missing": [
+    "16 Wishes|2010",
+    "Agent Cody Banks|2003",
+    "America's Test Kitchen|2022",
+    "Anthony Bourdain: A Cook's Tour|2013",
+    "Beachfront Bargain Hunt Renovation|2024",
+    "Beachfront Bargain Hunt|2018",
+    "Big Buck Bunny|2008",
+    "Bizarre Foods With Andrew Zimmern|2017",
+    "Bob the Butler|2005",
+    "Borderlands|2024",
+    "Brother vs. Brother|2023",
+    "Central Intelligence|2016",
+    "Collide|2016",
+    "Extreme Homes|2015",
+    "Eyes for the Job|2017",
+    "Father Brown (1974)|1974",
+    "Flyboys|2006",
+    "Food Paradise|2022",
+    "Frontier|2018",
+    "Gifted|2017",
+    "Goodtaste with Tanji|2016",
+    "Grand Designs|2019",
+    "Igor|2008",
+    "Kong: Skull Island|2017",
+    "Labyrinth|1986",
+    "MasterChef|2024",
+    "Max|2015",
+    "Men in Black|1997",
+    "Missing Link|2019",
+    "Mr. Deeds|2002",
+    "My Lottery Dream Home|2023",
+    "Open Season 3|2010",
+    "Property Brothers|2019",
+    "Rachael Ray's Italian Dream Home|2024",
+    "Spy Kids 4: All the Time in the World|2011",
+    "The Addams Family 2|2021",
+    "The Addams Family|2019",
+    "The Ant Bully|2006",
+    "The Chosen|2017",
+    "The Chosen|2019",
+    "The Dark Crystal|1982",
+    "The Imitation Game|2014",
+    "The Last Unicorn|1982",
+    "The Magnificent Seven|2016",
+    "The Maze Runner|2014",
+    "The Nut Job|2014",
+    "The Pink Panther 2|2009",
+    "The Pirates! Band of Misfits|2012",
+    "The Secret Life of Pets|2016",
+    "The Secret of NIMH|1982",
+    "The Spy Next Door|2010",
+    "The Ultimate Gift|2006",
+    "The Ultimate Life|2013",
+    "The Yearling|1994",
+    "Zoom|2006",
+    "Zulu|1964"
+  ]
 }
