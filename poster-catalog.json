@@ -160,7 +160,42 @@
     "The Fifth Element|1997": "posters/the-fifth-element-1997-f10cc227.jpg",
     "Jumanji|1995": "posters/jumanji-1995-e756a229.jpg",
     "Salt|2010": "posters/salt-2010-f500cb6c.jpg",
-    "24: Legacy|2017": "posters/24-legacy-2017-3197e2e6.jpg"
+    "24: Legacy|2017": "posters/24-legacy-2017-3197e2e6.jpg",
+    "Bullitt|1968": "posters/bullitt-1968-ae9c933c.jpg",
+    "Dial M For Murder|1954": "posters/dial-m-for-murder-1954-109da9bb.jpg",
+    "Forbidden Planet|1956": "posters/forbidden-planet-1956-cb6cd6b1.jpg",
+    "The Adventures Of Robin Hood|1938": "posters/the-adventures-of-robin-hood-1938-52217c0d.jpg",
+    "Dark Passage|1947": "posters/dark-passage-1947-5e8c1562.jpg",
+    "North By Northwest|1959": "posters/north-by-northwest-1959-8da1a044.jpg",
+    "Sergeant York|1941": "posters/sergeant-york-1941-398ff214.jpg",
+    "Drunken Master|1978": "posters/drunken-master-1978-e803582c.jpg",
+    "Guess Who's Coming to Dinner|1967": "posters/guess-who-s-coming-to-dinner-1967-b06e7cd5.jpg",
+    "Ben-Hur|1959": "posters/ben-hur-1959-25e8f7ee.jpg",
+    "Mr. Smith Goes to Washington|1939": "posters/mr-smith-goes-to-washington-1939-3c52b39a.jpg",
+    "Battle of the Bulge|1965": "posters/battle-of-the-bulge-1965-a1c6d798.jpg",
+    "Seven Samurai|1954": "posters/seven-samurai-1954-3a5c6a99.jpg",
+    "The Golden Hawk|1952": "posters/the-golden-hawk-1952-90cfdc38.jpg",
+    "Godzilla 2000|1999": "posters/godzilla-2000-1999-28f9b9cd.jpg",
+    "The Phantom|1996": "posters/the-phantom-1996-2fe7e3d2.jpg",
+    "Lone Wolf McQuade|1983": "posters/lone-wolf-mcquade-1983-2275d7aa.jpg",
+    "12 Angry Men|1957": "posters/12-angry-men-1957-3ab86688.jpg",
+    "Letters to God|2010": "posters/letters-to-god-2010-3367ef24.jpg",
+    "Alone Yet Not Alone|2012": "posters/alone-yet-not-alone-2012-cfc451ca.jpg",
+    "Bulletproof Monk|2003": "posters/bulletproof-monk-2003-95b1d4fd.jpg",
+    "The Forbidden Kingdom|2008": "posters/the-forbidden-kingdom-2008-4eaad988.jpg",
+    "Stargate|1994": "posters/stargate-1994-b6bb16e4.jpg",
+    "Knowing|2009": "posters/knowing-2009-b3c5f5ab.jpg",
+    "Half Past Dead|2002": "posters/half-past-dead-2002-3d1bcc89.jpg",
+    "The Cave|2005": "posters/the-cave-2005-1f5e4564.jpg",
+    "My Girl|1991": "posters/my-girl-1991-cc642658.jpg",
+    "Edward Scissorhands|1990": "posters/edward-scissorhands-1990-19dffa88.jpg",
+    "The Last Dragon|1985": "posters/the-last-dragon-1985-bfd6082c.jpg",
+    "Phenomenon|1996": "posters/phenomenon-1996-bfb55596.jpg",
+    "Best of the Best|1989": "posters/best-of-the-best-1989-14691c8b.jpg",
+    "Jason and the Argonauts|1963": "posters/jason-and-the-argonauts-1963-f9a82f06.jpg",
+    "Source Code|2011": "posters/source-code-2011-7d8448cd.jpg",
+    "Big Trouble in Little China|1986": "posters/big-trouble-in-little-china-1986-0dd6fe95.jpg",
+    "The Batman|2004": "posters/the-batman-2004-f294b9af.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -746,6 +781,146 @@
     "24: Legacy|2017": {
       "provider": "Tubi title-page portrait artwork",
       "url": "https://canvas-lb.tubitv.com/opts/lShZrumI3FBP8A==/a1f210d8-8989-4cae-80e8-968bcf833d74/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Bullitt|1968": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/5-OLmltE0ax9kA==/2cea5dac-6823-4552-a8f2-1b3eba619a93/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Dial M For Murder|1954": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/xphsLfe9vsX2BA==/69f2aba1-3ca6-40ca-89b7-b4ad3fd18dc4/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Forbidden Planet|1956": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/EfdD7kaLEVc6qA==/37081d78-f889-43c1-8da8-6f42377cf65d/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Adventures Of Robin Hood|1938": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/oaarYXnDPFwXdw==/7f338c1e-433a-4d80-9d15-6b2502f5c3d3/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Dark Passage|1947": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/xEkDG7tyRJDnHQ==/2bb85482-f5ff-4cce-aa2c-bb1c94c294c1/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "North By Northwest|1959": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/_yxmYJIckTMHDw==/49ac22c7-5cb3-4c0e-ac57-d174cca40da9/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Sergeant York|1941": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/lBVr8czCcIGIlw==/441b1453-7c5e-4511-a227-fa6ac3a36501/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Drunken Master|1978": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/BRWiXRZBmliJlw==/08c84df9-fe13-4536-aace-b0225e793052/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Guess Who's Coming to Dinner|1967": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/z7_0OTv2kySCkw==/307873a6-6810-496b-88b1-5da9d817f247/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Ben-Hur|1959": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Fz-EpBS2H_IPdw==/6606194c-95c1-4cae-93f6-f70dc93b28ca/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Mr. Smith Goes to Washington|1939": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/R8rCZwZwmzDNcg==/e895a619-4d0c-42dc-accc-e013cb5632e5/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Battle of the Bulge|1965": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Yd2Uxgh8kkAOUg==/364a4553-815b-4eb1-8d77-253b58515e45/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Seven Samurai|1954": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/bb6g6aPFyN2twA==/d7e79302-e617-427f-be54-ebc49731c865/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Golden Hawk|1952": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/FT3SM0wYgTf9Lg==/63217916-d69a-45b6-869b-a467025922f0/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Godzilla 2000|1999": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/ZL7sIs5kFU176g==/eeed9e9a-4fb5-4314-9ecb-39228ba25241/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Phantom|1996": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/r2bnGVGdWcKDPA==/19c2c8c5-7933-4d15-8a26-308ac137fa8b/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Lone Wolf McQuade|1983": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/8FLaJhPtVqBgGQ==/e04099ca-7d10-46c6-bdb5-18680ba739e5/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "12 Angry Men|1957": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/5pp3UmuvfclYHg==/beb1e844-b18b-4c00-9518-3b1aaaefdef6/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Letters to God|2010": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/V0dTN4Qw5tmvUg==/8b706ad9-a916-48b9-9cf1-fa75f748661e/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Alone Yet Not Alone|2012": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/utjefLP1ImyltA==/a01f9164-e43c-48c6-a055-33b438e54ec5/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Bulletproof Monk|2003": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/s4PJsSOceMphow==/ca6db18d-eabd-4ac8-acdb-fc7f5b090431/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Forbidden Kingdom|2008": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/WDNW53SbqkTTYw==/a69dadbc-f4c4-463a-8d0f-80b3056cb184/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Stargate|1994": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/GAYaenVPd4sPIQ==/1e860965-493c-4738-b26c-ea0b0845f5ad/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Knowing|2009": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/fFuKVUTC9NbHYw==/f318952d-0bcd-4f75-b974-db44ad0eb305/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Half Past Dead|2002": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/wmTfZlEho1tk4A==/14225b2d-5dab-4551-b8a4-9b6fa0efac4c/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Cave|2005": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/aB6u-sDPvPSxOw==/d4e6aff7-2797-44dd-bee5-888291dacafb/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "My Girl|1991": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Mv4dyWeLtbXsWQ==/cbfdd357-b39f-4ed7-ae74-2e03851e6213/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Edward Scissorhands|1990": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/ULemKPZ0zUxBng==/ac7cc9f5-6ed3-4d65-99b3-2fe9919e178b/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Last Dragon|1985": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/49EsDM6yXxjfWg==/5775db5b-5bed-4fc2-918d-792f20f9829c/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Phenomenon|1996": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/XC1ea-PfFkAaNQ==/587c19dd-1160-4e78-9e4e-1651c6a91a03/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Best of the Best|1989": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/QSApsmrGPgdFMw==/9b6b840c-6b1d-4ae3-891d-08b9975fae24/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Jason and the Argonauts|1963": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/vZX_YpE6ojGoUQ==/240d7437-8e38-43ab-b092-9bb5bece1305/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Source Code|2011": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/g_ObHhQnxJM5qQ==/306854a1-0376-4d27-88e4-65b50fa6d808/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "Big Trouble in Little China|1986": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/Mfc8Xsl-drHcRw==/593e5b55-56bf-4391-8814-02a8a36d182f/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Batman|2004": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/5xmP5Ux01vxjcg==/a333fd97-0474-4acd-b767-12d6629ec643/CJgDEMcEOgUxLjEuOQ=="
     }
   },
   "missing": [

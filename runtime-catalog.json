@@ -599,6 +599,7 @@
     "year": 2019,
     "type": "Series",
     "artwork": null,
+    "source": "https://tubitv.com/series/300020877/stumptown",
     "embedded": false
   },
   {
@@ -1336,6 +1337,286 @@
     "type": "Series",
     "artwork": null,
     "source": "https://tubitv.com/series/300006346/24-legacy",
+    "embedded": false
+  },
+  {
+    "title": "Bullitt",
+    "year": 1968,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100012203/bullitt",
+    "embedded": false
+  },
+  {
+    "title": "Dial M For Murder",
+    "year": 1954,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100012205/dial-m-for-murder",
+    "embedded": false
+  },
+  {
+    "title": "Forbidden Planet",
+    "year": 1956,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100012215/forbidden-planet",
+    "embedded": false
+  },
+  {
+    "title": "The Adventures Of Robin Hood",
+    "year": 1938,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100012238/the-adventures-of-robin-hood",
+    "embedded": false
+  },
+  {
+    "title": "Dark Passage",
+    "year": 1947,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100012250/dark-passage",
+    "embedded": false
+  },
+  {
+    "title": "North By Northwest",
+    "year": 1959,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100012522/north-by-northwest",
+    "embedded": false
+  },
+  {
+    "title": "Sergeant York",
+    "year": 1941,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100012551/sergeant-york",
+    "embedded": false
+  },
+  {
+    "title": "Drunken Master",
+    "year": 1978,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100014460/drunken-master",
+    "embedded": false
+  },
+  {
+    "title": "Guess Who's Coming to Dinner",
+    "year": 1967,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100022158/guess-who-s-coming-to-dinner",
+    "embedded": false
+  },
+  {
+    "title": "Ben-Hur",
+    "year": 1959,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100028628/ben-hur",
+    "embedded": false
+  },
+  {
+    "title": "Mr. Smith Goes to Washington",
+    "year": 1939,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100039102/mr-smith-goes-to-washington",
+    "embedded": false
+  },
+  {
+    "title": "Battle of the Bulge",
+    "year": 1965,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100042094/battle-of-the-bulge",
+    "embedded": false
+  },
+  {
+    "title": "Seven Samurai",
+    "year": 1954,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100051686/seven-samurai",
+    "embedded": false
+  },
+  {
+    "title": "The Golden Hawk",
+    "year": 1952,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100064512/the-golden-hawk",
+    "embedded": false
+  },
+  {
+    "title": "Godzilla 2000",
+    "year": 1999,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/100067646/godzilla-2000",
+    "embedded": false
+  },
+  {
+    "title": "The Phantom",
+    "year": 1996,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/307874/the-phantom",
+    "embedded": false
+  },
+  {
+    "title": "Lone Wolf McQuade",
+    "year": 1983,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/310141/lone-wolf-mcquade",
+    "embedded": false
+  },
+  {
+    "title": "12 Angry Men",
+    "year": 1957,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/310154/12-angry-men",
+    "embedded": false
+  },
+  {
+    "title": "Letters to God",
+    "year": 2010,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/372434/letters-to-god",
+    "embedded": false
+  },
+  {
+    "title": "Alone Yet Not Alone",
+    "year": 2012,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/382397/alone-yet-not-alone",
+    "embedded": false
+  },
+  {
+    "title": "Bulletproof Monk",
+    "year": 2003,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/404574/bulletproof-monk",
+    "embedded": false
+  },
+  {
+    "title": "The Forbidden Kingdom",
+    "year": 2008,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/461204/the-forbidden-kingdom",
+    "embedded": false
+  },
+  {
+    "title": "Stargate",
+    "year": 1994,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/475643/stargate",
+    "embedded": false
+  },
+  {
+    "title": "Knowing",
+    "year": 2009,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/494327/knowing",
+    "embedded": false
+  },
+  {
+    "title": "Half Past Dead",
+    "year": 2002,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/528637/half-past-dead",
+    "embedded": false
+  },
+  {
+    "title": "The Cave",
+    "year": 2005,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/543723/the-cave",
+    "embedded": false
+  },
+  {
+    "title": "My Girl",
+    "year": 1991,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/571076/my-girl",
+    "embedded": false
+  },
+  {
+    "title": "Edward Scissorhands",
+    "year": 1990,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/643408/edward-scissorhands",
+    "embedded": false
+  },
+  {
+    "title": "The Last Dragon",
+    "year": 1985,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/651100/the-last-dragon",
+    "embedded": false
+  },
+  {
+    "title": "Phenomenon",
+    "year": 1996,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/655132/phenomenon",
+    "embedded": false
+  },
+  {
+    "title": "Best of the Best",
+    "year": 1989,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/658026/best-of-the-best",
+    "embedded": false
+  },
+  {
+    "title": "Jason and the Argonauts",
+    "year": 1963,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/674726/jason-and-the-argonauts",
+    "embedded": false
+  },
+  {
+    "title": "Source Code",
+    "year": 2011,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/675386/source-code",
+    "embedded": false
+  },
+  {
+    "title": "Big Trouble in Little China",
+    "year": 1986,
+    "type": "Movies",
+    "artwork": null,
+    "source": "https://tubitv.com/movies/714357/big-trouble-in-little-china",
+    "embedded": false
+  },
+  {
+    "title": "The Batman",
+    "year": 2004,
+    "type": "Series",
+    "artwork": null,
+    "source": "https://tubitv.com/series/300019069/the-batman",
     "embedded": false
   }
 ]
