@@ -70,7 +70,11 @@
     "The Pink Panther 2|2009": "posters/the-pink-panther-2-2009-a8e64da2.jpg",
     "Kong: Skull Island|2017": "posters/kong-skull-island-2017-5b746600.jpg",
     "Borderlands|2024": "posters/borderlands-2024-5f5d0c30.jpg",
-    "Mr. Deeds|2002": "posters/mr-deeds-2002-d7380048.jpg"
+    "Mr. Deeds|2002": "posters/mr-deeds-2002-d7380048.jpg",
+    "The Imitation Game|2014": "posters/the-imitation-game-2014-ede0e683.jpg",
+    "Gifted|2017": "posters/gifted-2017-9231804a.jpg",
+    "The Magnificent Seven|2016": "posters/the-magnificent-seven-2016-adcfd356.jpg",
+    "The Spy Next Door|2010": "posters/the-spy-next-door-2010-e58b4d02.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -296,6 +300,22 @@
     "Mr. Deeds|2002": {
       "provider": "Existing provider artwork",
       "url": "https://canvas-lb.tubitv.com/opts/wXcCJiItXTiAGw==/9eacd04d-b207-455c-8929-480b3cdc87a4/CJgDEMcEOgUxLjEuOQ=="
+    },
+    "The Imitation Game|2014": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/87/The_Imitation_Game_%282014%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "Gifted|2017": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/43/Gifted_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "The Magnificent Seven|2016": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/ec/Magnificent_Seven_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "The Spy Next Door|2010": {
+      "provider": "Wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/6d/Spy_next_door_ver2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   },
   "missing": [
@@ -303,7 +323,6 @@
     "Eyes for the Job|2017",
     "Father Brown (1974)|1974",
     "Frontier|2018",
-    "Gifted|2017",
     "Goodtaste with Tanji|2016",
     "Labyrinth|1986",
     "MasterChef|2024",
@@ -312,9 +331,6 @@
     "Spy Kids 4: All the Time in the World|2011",
     "The Chosen|2017",
     "The Chosen|2019",
-    "The Imitation Game|2014",
-    "The Magnificent Seven|2016",
-    "The Spy Next Door|2010",
     "The Ultimate Gift|2006",
     "The Ultimate Life|2013",
     "Zulu|1964"
