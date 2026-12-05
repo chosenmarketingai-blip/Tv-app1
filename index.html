@@ -324,10 +324,54 @@ if (description) {
   synopsis.textContent = description;
   panel.append(synopsis);
 }
-const actions=document.createElement("div");actions.className="actions48";const tv=document.createElement("button");tv.textContent="▱ Watch on TV";tv.onclick=()=>{const v=screen.querySelector("video");if(v&&typeof v.webkitShowPlaybackTargetPicker==="function"){v.webkitShowPlaybackTargetPicker();return}if(!tvPanel.open)tvPanel.showModal()};const save=document.createElement("button");function label(){save.textContent=watch.includes(i)?"✓ My List":"+ My List"}label();save.onclick=()=>{watch=watch.includes(i)?watch.filter(x=>x!==i):[...watch,i];try{localStorage.setItem("streamone-filtered-v2",JSON.stringify(watch))}catch(e){}label()};actions.append(tv,save);panel.append(actions);const status=document.createElement("p");status.className="status48";status.setAttribute("role","status");panel.append(status);
+const actions=document.createElement("div");actions.className="actions48";const tv=document.createElement("button");tv.textContent = native(d) ? "AirPlay" : "Watch on TV";
+tv.onclick = () => {
+  if (native(d)) {
+    const video = showNativeVideo();
+    if (typeof video.webkitShowPlaybackTargetPicker === "function") {
+      try {
+        video.webkitShowPlaybackTargetPicker();
+        if (video.webkitCurrentPlaybackTargetIsWireless && video.paused) startNativeVideo(video);
+        return;
+      } catch {
+        status.textContent = "Could not open AirPlay. Try the video’s AirPlay control.";
+      }
+    }
+  }
+  if (!tvPanel.open) tvPanel.showModal();
+};
+const save=document.createElement("button");function label(){save.textContent=watch.includes(i)?"✓ My List":"+ My List"}label();save.onclick=()=>{watch=watch.includes(i)?watch.filter(x=>x!==i):[...watch,i];try{localStorage.setItem("streamone-filtered-v2",JSON.stringify(watch))}catch(e){}label()};actions.append(tv,save);panel.append(actions);const status=document.createElement("p");status.className="status48";status.setAttribute("role","status");panel.append(status);
 function playYoutube(id,playlist=false){screen.style.backgroundImage="none";screen.replaceChildren();const f=document.createElement("iframe");f.id="filmFrame";f.title=d[0];f.src=playlist?"https://www.youtube-nocookie.com/embed/videoseries?list="+encodeURIComponent(id)+"&playsinline=1&autoplay=1":"https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id)+"?playsinline=1&autoplay=1&rel=0";f.allow="autoplay; encrypted-media; fullscreen; picture-in-picture";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";screen.append(f);status.textContent="If the embedded video is unavailable or requests sign-in, playback is restricted by its source. No automatic external redirect."}
 const episodes=(episodeMap.get(d)?.episodes||[]).filter(e=>validId(e.id));const seasons=(distributorSeasons.get(d[0])||[]).filter(s=>typeof s[1]==="string"&&s[1].length>10);const movie=filmMetadata.get(d);
-poster.onclick=()=>{if(native(d)){screen.style.backgroundImage="none";screen.replaceChildren();const v=document.createElement("video");v.src="https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8";v.controls=true;v.playsInline=true;v.setAttribute("x-webkit-airplay","allow");screen.append(v);v.play().catch(()=>{});v.onerror=()=>status.textContent="Video unavailable."}else if(validId(movie?.id))playYoutube(movie.id);else if(episodes.length)playYoutube(episodes[0].id);else if(seasons.length)playYoutube(seasons[0][1],true)};
+function showNativeVideo() {
+  const current = screen.querySelector("video");
+  if (current) return current;
+
+  const video = document.createElement("video");
+  video.controls = true;
+  video.playsInline = true;
+  video.preload = "metadata";
+  video.setAttribute("x-webkit-airplay", "allow");
+  video.src = nativeMedia[d[0]].url;
+  video.addEventListener("error", () => { status.textContent = "Video unavailable."; });
+  video.addEventListener("webkitcurrentplaybacktargetiswirelesschanged", () => {
+    if (video.webkitCurrentPlaybackTargetIsWireless && video.paused) startNativeVideo(video);
+  });
+  screen.style.backgroundImage = "none";
+  screen.replaceChildren(video);
+  return video;
+}
+function startNativeVideo(video) {
+  video.play().catch(() => {
+    if (video.isConnected && !video.error) status.textContent = "Press Play in the video player to continue.";
+  });
+}
+poster.onclick = () => {
+  if (native(d)) startNativeVideo(showNativeVideo());
+  else if (validId(movie?.id)) playYoutube(movie.id);
+  else if (episodes.length) playYoutube(episodes[0].id);
+  else if (seasons.length) playYoutube(seasons[0][1], true);
+};
 if(d[4]==="Series"){const area=document.createElement("div");area.className="episodes48";const title=document.createElement("h2");title.textContent="Available episodes";area.append(title);for(const e of episodes){const b=document.createElement("button");b.textContent="▶ "+e.title;b.setAttribute("aria-pressed","false");b.onclick=()=>{area.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");playYoutube(e.id)};area.append(b)}for(const [n,id] of seasons){const b=document.createElement("button");b.textContent="▶ Season "+n+" playlist";b.onclick=()=>playYoutube(id,true);area.append(b)}panel.append(area);status.textContent="Only connected episodes and playlists are shown; complete seasons are not guaranteed."}
 getArt(d).then(a=>{if(a?.poster&&screen.isConnected&&poster.isConnected&&!screen.dataset.localPoster){screen.style.backgroundImage='linear-gradient(#0006,#0009),url('+JSON.stringify(a.poster)+')';screen.style.backgroundSize="cover";screen.style.backgroundPosition="center"}}).catch(()=>{});window.scrollTo(0,0)};
 })();
@@ -542,7 +586,7 @@ for (const movie of [
   filmMetadata.set(entry, { id, channel, mins, description });
 }
 </script><style>#streamBackBar #streamVersion34{display:inline!important;margin-left:auto;color:#ddd;font-size:11px;white-space:nowrap}#streamBackBar #refresh34{font-size:12px;color:white;background:#292929;padding:5px 8px}#streamBackBar #streamVersion34[data-failed="true"]{color:#ffb4b4}</style><script>
-(function(){const bar=document.getElementById("streamBackBar");if(!bar)return;const status=document.createElement("span");status.id="streamVersion34";status.textContent="v63";bar.append(status);const b=document.createElement("button");b.id="refresh34";b.textContent="Update ↻";b.onclick=()=>{const url=new URL(location.href);url.searchParams.set("refresh",Date.now().toString());location.replace(url.href)};bar.append(b);try{render();status.textContent="v63 · Ready"}catch(e){status.textContent="v63 · Error";status.dataset.failed="true";console.error(e)}window.addEventListener("error",e=>{if(e.error){status.textContent="v63 · Error";status.dataset.failed="true"}});releaseLabel.textContent="Version 63";document.querySelector("footer").firstChild.textContent="Stream One · Version 63 · Play inside Stream One."})();
+(function(){const bar=document.getElementById("streamBackBar");if(!bar)return;const status=document.createElement("span");status.id="streamVersion34";status.textContent="v64";bar.append(status);const b=document.createElement("button");b.id="refresh34";b.textContent="Update ↻";b.onclick=()=>{const url=new URL(location.href);url.searchParams.set("refresh",Date.now().toString());location.replace(url.href)};bar.append(b);try{render();status.textContent="v64 · Ready"}catch(e){status.textContent="v64 · Error";status.dataset.failed="true";console.error(e)}window.addEventListener("error",e=>{if(e.error){status.textContent="v64 · Error";status.dataset.failed="true"}});releaseLabel.textContent="Version 64";document.querySelector("footer").firstChild.textContent="Stream One · Version 64 · Play inside Stream One."})();
 </script><script>
-(function(){let checking=false;async function check(){if(checking||document.hidden)return;checking=true;try{const u=new URL("./build.json",location.href);u.searchParams.set("t",Date.now());const r=await fetch(u,{cache:"no-store"});if(!r.ok)return;const v=await r.json();if(v.version>63){const b=document.getElementById("refresh34");if(b){b.textContent="Update available";b.style.background="#b20710"}}}catch(e){}finally{checking=false}}document.addEventListener("visibilitychange",check);window.addEventListener("pageshow",check);check()})();
+(function(){let checking=false;async function check(){if(checking||document.hidden)return;checking=true;try{const u=new URL("./build.json",location.href);u.searchParams.set("t",Date.now());const r=await fetch(u,{cache:"no-store"});if(!r.ok)return;const v=await r.json();if(v.version>64){const b=document.getElementById("refresh34");if(b){b.textContent="Update available";b.style.background="#b20710"}}}catch(e){}finally{checking=false}}document.addEventListener("visibilitychange",check);window.addEventListener("pageshow",check);check()})();
 </script><style>#accounts40{display:inline-block!important;margin:6px;font-size:12px;background:#303030}</style><style>#accounts40,#guestMode39{display:none!important}</style></body></html>
