@@ -289,7 +289,15 @@
     "Sabrina: The Animated Series|1999": "posters/sabrina-the-animated-series-1999-c76e5867.jpg",
     "Adventures of Sonic the Hedgehog|1993": "posters/adventures-of-sonic-the-hedgehog-1993-098b42c4.jpg",
     "Unsolved Mysteries with Robert Stack|1987": "posters/unsolved-mysteries-with-robert-stack-1987-d72d2f07.jpg",
-    "Wild Kratts|2011": "posters/wild-kratts-2011-e8e645d2.jpg"
+    "Wild Kratts|2011": "posters/wild-kratts-2011-e8e645d2.jpg",
+    "Beyond Belief: Fact or Fiction|1997": "posters/beyond-belief-fact-or-fiction-1997-c5ce3913.jpg",
+    "The FBI Files|1998": "posters/the-fbi-files-1998-55fe4d57.jpg",
+    "Bloodline Detectives|2020": "posters/bloodline-detectives-2020-5991a2df.jpg",
+    "Sherlock Holmes|1954": "posters/sherlock-holmes-1954-f2b3a9a5.jpg",
+    "The Dick Van Dyke Show|1961": "posters/the-dick-van-dyke-show-1961-5670edc7.jpg",
+    "The Red Green Show|1991": "posters/the-red-green-show-1991-a33b9108.jpg",
+    "The Kids in the Hall|1989": "posters/the-kids-in-the-hall-1989-c1fd3ef0.jpg",
+    "The Weird Al Show|1997": "posters/the-weird-al-show-1997-a03c314b.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -1485,6 +1493,46 @@
       "provider": "TVmaze original portrait artwork",
       "url": "https://static.tvmaze.com/uploads/images/original_untouched/32/81100.jpg",
       "page": "https://www.tvmaze.com/shows/9188/wild-kratts"
+    },
+    "Beyond Belief: Fact or Fiction|1997": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/c0VXeBen-_VKFg==/7306954d-802f-4cc4-a538-5ab06ab6748f/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/4818/beyond-belief-fact-or-fiction"
+    },
+    "The FBI Files|1998": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/HcZZpKRix53b4w==/4da7a9e3-5466-4e4b-ab81-e22c60420bb1/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/167/the-fbi-files"
+    },
+    "Bloodline Detectives|2020": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/J04PPd1WFthwYA==/fe4a3877-56f5-4665-8f97-1fe9aabb47c1/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/300006732/bloodline-detectives"
+    },
+    "Sherlock Holmes|1954": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/U0nQIgGTm0LG1A==/640873f0-2189-4417-bef5-e9bdf514b4cb/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/0300007859/sherlock-holmes"
+    },
+    "The Dick Van Dyke Show|1961": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/dMvxof1Gp4I3FA==/d01e53cd-9b39-4a60-a6a2-fe214de6c18d/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/300008096/the-dick-van-dyke-show"
+    },
+    "The Red Green Show|1991": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/jXF4hGG2qvf4ow==/a438e826-df79-40a3-9405-543138640153/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/0300009731/the-red-green-show"
+    },
+    "The Kids in the Hall|1989": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/NqIDEW9w-iXUNA==/b0ebc370-5ad5-4f29-85f4-8051e806331e/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/300009003/the-kids-in-the-hall"
+    },
+    "The Weird Al Show|1997": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/_4P0bh9hteypjA==/5a931f5b-39f4-46f0-b4de-27bad0431b24/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/0386/the-weird-al-show"
     }
   },
   "missing": [

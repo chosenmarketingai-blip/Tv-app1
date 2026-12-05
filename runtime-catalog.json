@@ -2038,5 +2038,61 @@
     "type": "Series",
     "artwork": null,
     "embedded": true
+  },
+  {
+    "title": "Beyond Belief: Fact or Fiction",
+    "year": 1997,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The FBI Files",
+    "year": 1998,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Bloodline Detectives",
+    "year": 2020,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Sherlock Holmes",
+    "year": 1954,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Dick Van Dyke Show",
+    "year": 1961,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Red Green Show",
+    "year": 1991,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Kids in the Hall",
+    "year": 1989,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Weird Al Show",
+    "year": 1997,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
   }
 ]
