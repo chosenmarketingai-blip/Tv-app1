@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -36,5 +38,12 @@ jobs:
           git add posters/ poster-catalog.json runtime-catalog.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Store validated poster image files"
-          git pull --rebase
-          git push
+          git fetch origin main
+          if ! git rebase origin/main; then
+            git checkout --theirs poster-catalog.json
+            git show origin/main:poster-catalog.json > /tmp/remote-posters.json
+            python -c 'import json; p="poster-catalog.json"; a=json.load(open("/tmp/remote-posters.json")); b=json.load(open(p)); [(b.setdefault(k,{}).update({x:y for x,y in a.get(k,{}).items() if x not in b.get(k,{})})) for k in ["posters","sources","wikipedia"]]; b["missing"]=[x for x in b.get("missing",[]) if x not in b["posters"]]; open(p,"w").write(json.dumps(b,indent=2,ensure_ascii=False)+"\n")'
+            git add poster-catalog.json
+            GIT_EDITOR=true git rebase --continue
+          fi
+          git push origin HEAD:main
