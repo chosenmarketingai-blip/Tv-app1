@@ -303,7 +303,22 @@
     "Gulliver's Travels|1996": "posters/gulliver-s-travels-1996-f8a1fc94.jpg",
     "Moby Dick|1998": "posters/moby-dick-1998-1da9d816.jpg",
     "Merlin's Apprentice|2006": "posters/merlin-s-apprentice-2006-86cfec09.jpg",
-    "Scarlett|1994": "posters/scarlett-1994-8894287e.jpg"
+    "Scarlett|1994": "posters/scarlett-1994-8894287e.jpg",
+    "The Odyssey|1997": "posters/the-odyssey-1997-c2275b52.jpg",
+    "Earthsea|2004": "posters/earthsea-2004-24a1c8f7.jpg",
+    "The Colour of Magic|2008": "posters/the-colour-of-magic-2008-f531fb5e.jpg",
+    "Jason and the Argonauts|2000": "posters/jason-and-the-argonauts-2000-daf5265a.jpg",
+    "Son of the Dragon|2007": "posters/son-of-the-dragon-2007-45709adc.jpg",
+    "Meteor|2009": "posters/meteor-2009-108eea20.jpg",
+    "Eve of Destruction|2013": "posters/eve-of-destruction-2013-92418ad0.jpg",
+    "Jules Verne's Mysterious Island|2005": "posters/jules-verne-s-mysterious-island-2005-4eefd64a.jpg",
+    "Category 7: The End of the World|2005": "posters/category-7-the-end-of-the-world-2005-48cecf83.jpg",
+    "Journey to the Center of the Earth|1999": "posters/journey-to-the-center-of-the-earth-1999-127ccbf2.jpg",
+    "The Curse of King Tut's Tomb|2006": "posters/the-curse-of-king-tut-s-tomb-2006-194d2ccc.jpg",
+    "XIII: The Conspiracy|2008": "posters/xiii-the-conspiracy-2008-8d6148f6.jpg",
+    "Beyond|2012": "posters/beyond-2012-76a48355.jpg",
+    "A Christmas Karen|2022": "posters/a-christmas-karen-2022-b959ecc5.jpg",
+    "The Family Holiday|2007": "posters/the-family-holiday-2007-a8e25b09.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -1569,6 +1584,81 @@
       "provider": "Tubi title-page portrait artwork",
       "url": "https://canvas-lb.tubitv.com/opts/rR5y39M7Bn3Lmg==/e094b0b1-dc8b-4508-b275-cecb745359d4/CJgDEMcEOgUxLjEuOQ==",
       "page": "https://tubitv.com/series/300000401/scarlett"
+    },
+    "The Odyssey|1997": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/143920853/s718/the-odyssey-1997.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/the-odyssey-1997"
+    },
+    "Earthsea|2004": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/302219177/s718/legend-of-earthsea.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/legend-of-earthsea"
+    },
+    "The Colour of Magic|2008": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/239730018/s718/the-colour-of-magic.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/the-colour-of-magic"
+    },
+    "Jason and the Argonauts|2000": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/48837833/s718/jason-and-the-argonauts.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/jason-and-the-argonauts"
+    },
+    "Son of the Dragon|2007": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/341643820/s718/son-of-the-dragon.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/son-of-the-dragon"
+    },
+    "Meteor|2009": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/339105984/s718/meteor.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/meteor"
+    },
+    "Eve of Destruction|2013": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/28902941/s718/eve-of-destruction.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/eve-of-destruction"
+    },
+    "Jules Verne's Mysterious Island|2005": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/174950858/s718/mysterious-island.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/mysterious-island"
+    },
+    "Category 7: The End of the World|2005": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/902678/s718/category-7-the-end-of-the-world.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/category-7-the-end-of-the-world"
+    },
+    "Journey to the Center of the Earth|1999": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/180163828/s718/journey-to-the-center-of-the-earth.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/journey-to-the-center-of-the-earth"
+    },
+    "The Curse of King Tut's Tomb|2006": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/134990862/s718/the-curse-of-king-tuts-tomb.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/the-curse-of-king-tuts-tomb"
+    },
+    "XIII: The Conspiracy|2008": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/330347315/s718/xiii-the-conspiracy-2008.jpg",
+      "page": "https://www.justwatch.com/us/movie/xiii-the-conspiracy-2008"
+    },
+    "Beyond|2012": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/297729239/s718/beyond.jpg",
+      "page": "https://www.justwatch.com/uk/movie/beyond"
+    },
+    "A Christmas Karen|2022": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/355765780/s718/a-christmas-karen.jpg",
+      "page": "https://www.justwatch.com/us/movie/a-christmas-karen"
+    },
+    "The Family Holiday|2007": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/348031768/s718/the-family-holiday.jpg",
+      "page": "https://www.justwatch.com/us/movie/the-family-holiday"
     }
   },
   "missing": [

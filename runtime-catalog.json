@@ -1903,5 +1903,110 @@
     "type": "Series",
     "artwork": null,
     "embedded": true
+  },
+  {
+    "title": "The Odyssey",
+    "year": 1997,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Earthsea",
+    "year": 2004,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Colour of Magic",
+    "year": 2008,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Jason and the Argonauts",
+    "year": 2000,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Son of the Dragon",
+    "year": 2007,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Meteor",
+    "year": 2009,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Eve of Destruction",
+    "year": 2013,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Jules Verne's Mysterious Island",
+    "year": 2005,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Category 7: The End of the World",
+    "year": 2005,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Journey to the Center of the Earth",
+    "year": 1999,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Curse of King Tut's Tomb",
+    "year": 2006,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "XIII: The Conspiracy",
+    "year": 2008,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Beyond",
+    "year": 2012,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "A Christmas Karen",
+    "year": 2022,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "The Family Holiday",
+    "year": 2007,
+    "type": "Movies",
+    "artwork": null,
+    "embedded": true
   }
 ]
