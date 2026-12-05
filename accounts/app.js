@@ -22,31 +22,53 @@
     signOut.hidden = !signedIn;
     history.hidden = !signedIn;
     history.replaceChildren();
+    const rows = recentItems();
+    showHome(rows);
     if (!signedIn) return;
 
-    const byKey = new Map(window.streamOneWatchItems().map(item => [item.key, item]));
-    const rows = [...progress.entries()]
-      .filter(([key, value]) => value.position_seconds > 0 && byKey.has(key))
-      .sort(([, a], [, b]) => Date.parse(b.updated_at) - Date.parse(a.updated_at));
     const heading = document.createElement("h3");
-    heading.textContent = "Continue watching";
+    heading.textContent = "Continue Watching";
     history.append(heading);
     if (rows.length === 0) {
       const empty = document.createElement("p");
       empty.textContent = ready ? "No saved positions yet." : "Loading watch progress…";
       history.append(empty);
     }
-    for (const [key, value] of rows.slice(0, 12)) {
-      const item = byKey.get(key);
-      const link = document.createElement("button");
-      link.type = "button";
-      link.textContent = item.title + " · " + formatTime(value.position_seconds);
-      link.onclick = () => {
-        dialog.close();
-        item.open();
-      };
-      history.append(link);
-    }
+    for (const row of rows.slice(0, 12)) history.append(resumeButton(row));
+  }
+
+  function recentItems() {
+    if (!session || !ready || !progress.size) return [];
+    const byKey = new Map(window.streamOneWatchItems().map(item => [item.key, item]));
+    return [...progress.entries()]
+      .filter(([key, value]) => value.position_seconds > 0 && byKey.has(key))
+      .sort(([, a], [, b]) => Date.parse(b.updated_at) - Date.parse(a.updated_at))
+      .map(([key, value]) => ({ item: byKey.get(key), seconds: value.position_seconds }));
+  }
+
+  function resumeButton({ item, seconds }) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = item.title + " · " + formatTime(seconds);
+    button.onclick = () => {
+      if (dialog.open) dialog.close();
+      item.open();
+    };
+    return button;
+  }
+
+  function showHome(rows = recentItems()) {
+    const section = document.querySelector("[data-continue-home]");
+    if (!section) return;
+    section.replaceChildren();
+    section.hidden = rows.length === 0;
+    if (!rows.length) return;
+    const heading = document.createElement("h2");
+    heading.textContent = "Continue Watching";
+    const rail = document.createElement("div");
+    rail.className = "continue-home-rail";
+    for (const row of rows.slice(0, 6)) rail.append(resumeButton(row));
+    section.append(heading, rail);
   }
 
   function formatTime(seconds) {
@@ -82,7 +104,7 @@
       syncError = "Watch progress could not be loaded.";
     }
     ready = true;
-    status.textContent = syncError || "Signed in as " + next.user.email;
+    status.textContent = syncError || "Signed in as " + (next.user.user_metadata?.display_name || next.user.email);
     refresh();
   }
 
@@ -236,6 +258,7 @@
       <p role="status">Connecting to accounts…</p>
       <form>
         <label>Email <input required name="email" type="email" autocomplete="email"></label>
+        <label>Display name (for new accounts) <input name="displayName" autocomplete="name" maxlength="60"></label>
         <label>Password <input required name="password" type="password" autocomplete="current-password"></label>
         <button type="submit" value="signin" disabled>Sign in</button>
         <button type="submit" value="signup" disabled>Create account</button>
@@ -268,7 +291,7 @@
     form.onsubmit = async event => {
       event.preventDefault();
       const creating = event.submitter === signUp;
-      const { email, password } = Object.fromEntries(new FormData(form));
+      const { email, password, displayName } = Object.fromEntries(new FormData(form));
       if (creating && password.length < 12) {
         status.textContent = "Choose a password with at least 12 characters.";
         return;
@@ -278,7 +301,7 @@
       try {
         const credentials = { email: email.trim(), password };
         const { data, error } = creating
-          ? await client.auth.signUp({ ...credentials, options: { emailRedirectTo: new URL("./", location.href).href } })
+          ? await client.auth.signUp({ ...credentials, options: { emailRedirectTo: new URL("./", location.href).href, data: { display_name: displayName.trim().slice(0, 60) } } })
           : await client.auth.signInWithPassword(credentials);
         if (error) {
           status.textContent = creating ? "Could not create the account. Check your details and try again." : "Could not sign in. Check your email and password.";
@@ -305,6 +328,6 @@
       }
     };
   }
-  window.streamOneAccounts = { canPlay, saved, trackNative, trackYouTube };
+  window.streamOneAccounts = { canPlay, saved, trackNative, trackYouTube, showHome };
   document.addEventListener("DOMContentLoaded", init, { once: true });
 })();
