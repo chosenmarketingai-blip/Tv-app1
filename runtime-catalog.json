@@ -2108,5 +2108,33 @@
     "type": "Series",
     "artwork": null,
     "embedded": true
+  },
+  {
+    "title": "Gulliver's Travels",
+    "year": 1996,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Moby Dick",
+    "year": 1998,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Merlin's Apprentice",
+    "year": 2006,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
+  },
+  {
+    "title": "Scarlett",
+    "year": 1994,
+    "type": "Series",
+    "artwork": null,
+    "embedded": true
   }
 ]

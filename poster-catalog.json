@@ -299,7 +299,11 @@
     "The Kids in the Hall|1989": "posters/the-kids-in-the-hall-1989-c1fd3ef0.jpg",
     "The Weird Al Show|1997": "posters/the-weird-al-show-1997-a03c314b.jpg",
     "Danger Man (Secret Agent)|1960": "posters/danger-man-secret-agent-1960-4e0d31c6.jpg",
-    "Car 54, Where Are You?|1961": "posters/car-54-where-are-you-1961-d2164f38.jpg"
+    "Car 54, Where Are You?|1961": "posters/car-54-where-are-you-1961-d2164f38.jpg",
+    "Gulliver's Travels|1996": "posters/gulliver-s-travels-1996-f8a1fc94.jpg",
+    "Moby Dick|1998": "posters/moby-dick-1998-1da9d816.jpg",
+    "Merlin's Apprentice|2006": "posters/merlin-s-apprentice-2006-86cfec09.jpg",
+    "Scarlett|1994": "posters/scarlett-1994-8894287e.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -1545,6 +1549,26 @@
       "provider": "Tubi title-page portrait artwork",
       "url": "https://canvas-lb.tubitv.com/opts/71dNKSGJ0_1hKA==/1ab11527-0748-4ce0-9117-23742f6c73cd/CJgDEMcEOgUxLjEuOQ==",
       "page": "https://tubitv.com/series/943/car-54-where-are-you"
+    },
+    "Gulliver's Travels|1996": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/GeIyUZJg-eYi4g==/77cf718d-5115-42bc-8777-ce5a43767eb4/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/300009145/gullivers-travels"
+    },
+    "Moby Dick|1998": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/3wFP4IGElo6voQ==/c59bb6bd-3fed-41f4-8e39-8dc912a79e5f/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/0300009148/moby-dick"
+    },
+    "Merlin's Apprentice|2006": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/qsjvL8YEcHE4gA==/95ed15ac-4782-4589-aec8-6f16b8a5ffc9/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/300002096/merlins-apprentice"
+    },
+    "Scarlett|1994": {
+      "provider": "Tubi title-page portrait artwork",
+      "url": "https://canvas-lb.tubitv.com/opts/rR5y39M7Bn3Lmg==/e094b0b1-dc8b-4508-b275-cecb745359d4/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/series/300000401/scarlett"
     }
   },
   "missing": [
