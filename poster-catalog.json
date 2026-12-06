@@ -326,7 +326,10 @@
     "The Sasquatch Gang|2006": "posters/the-sasquatch-gang-2006-686dec87.jpg",
     "End of the World|2013": "posters/end-of-the-world-2013-11089395.jpg",
     "A Christmas Carol|2000": "posters/a-christmas-carol-2000-ed69b146.jpg",
-    "Christmas with the Prince|2023": "posters/christmas-with-the-prince-2023-c11e065b.jpg"
+    "Christmas with the Prince|2023": "posters/christmas-with-the-prince-2023-c11e065b.jpg",
+    "Archangel|2005": "posters/archangel-2005-959027b6.jpg",
+    "The Daniel Connection|2015": "posters/the-daniel-connection-2015-81a98c6f.jpg",
+    "Web of Lies|2010": "posters/web-of-lies-2010-1c9a948e.jpg"
   },
   "sources": {
     "Heartland|2007": {
@@ -1707,6 +1710,21 @@
       "provider": "JustWatch title-page full-size portrait",
       "url": "https://images.justwatch.com/poster/337749941/s718/christmas-with-the-prince.jpg",
       "page": "https://www.justwatch.com/us/movie/christmas-with-the-prince"
+    },
+    "Archangel|2005": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/239582849/s718/archangel.jpg",
+      "page": "https://www.justwatch.com/us/tv-show/archangel"
+    },
+    "The Daniel Connection|2015": {
+      "provider": "Tubi title-page portrait",
+      "url": "https://canvas-lb.tubitv.com/opts/dlBQJKQ3nX4a8Q==/143b9716-7f4c-4af5-8a68-482127e6a7ec/CJgDEMcEOgUxLjEuOQ==",
+      "page": "https://tubitv.com/movies/499766/the-daniel-connection"
+    },
+    "Web of Lies|2010": {
+      "provider": "JustWatch title-page full-size portrait",
+      "url": "https://images.justwatch.com/poster/233457717/s718/web-of-lies.jpg",
+      "page": "https://www.justwatch.com/us/movie/web-of-lies"
     }
   },
   "missing": [
