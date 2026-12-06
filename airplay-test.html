@@ -16,17 +16,26 @@
 <body>
   <main>
     <a href="./">Back to Stream One</a>
-    <h1>AirPlay test</h1>
-    <p>Tap Play to check the clip on your phone. Then tap AirPlay and choose your Apple TV.</p>
+    <h1>TV connection test</h1>
+    <ol>
+      <li>Tap Play and check that the clip moves on your iPhone.</li>
+      <li>Open Control Center, tap Screen Mirroring (two overlapping rectangles), choose your TV, and return to this page. Check whether the page and moving clip appear on the TV.</li>
+      <li>Stop Screen Mirroring in Control Center. Back here, tap AirPlay video and choose your TV to test sending the clip on its own.</li>
+    </ol>
     <video id="test-video" controls playsinline loop preload="metadata" x-webkit-airplay="allow" src="media/airplay-test.mp4"></video>
-    <button type="button" id="airplay">AirPlay</button>
+    <button type="button" id="airplay">AirPlay video</button>
     <p id="status" role="status"></p>
     <small>Excerpt from <a href="https://studio.blender.org/projects/big-buck-bunny/">Big Buck Bunny</a> © 2008 Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Trimmed and re-encoded.</small>
   </main>
   <script>
     const video = document.getElementById("test-video");
     const status = document.getElementById("status");
-    const mirror = "Use Safari on your iPhone, or choose Screen Mirroring in Control Center.";
+    const mirror = "The video picker is unavailable or was closed. Try this page in Safari, or test Screen Mirroring from Control Center.";
+    const updateRoute = connected => {
+      status.textContent = connected
+        ? "The browser reports that the TV is connected. Check for moving video on the TV and press Play if paused."
+        : "Video AirPlay disconnected.";
+    };
     document.getElementById("airplay").addEventListener("click", async () => {
       try {
         if (typeof video.webkitShowPlaybackTargetPicker === "function") {
@@ -41,10 +50,10 @@
       }
     });
     video.addEventListener("webkitcurrentplaybacktargetiswirelesschanged", () => {
-      status.textContent = video.webkitCurrentPlaybackTargetIsWireless
-        ? "AirPlay selected. Press Play if the clip is paused."
-        : "AirPlay disconnected.";
+      updateRoute(video.webkitCurrentPlaybackTargetIsWireless);
     });
+    video.remote?.addEventListener("connect", () => updateRoute(true));
+    video.remote?.addEventListener("disconnect", () => updateRoute(false));
     video.addEventListener("error", () => {
       status.textContent = "The test clip could not load on this device.";
     });

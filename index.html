@@ -261,16 +261,42 @@ const credit=document.querySelector("footer");if(credit)credit.style.opacity=".6
 .tile .art img.poster46:not([src]){display:none}
 .tile .art strong{font-size:clamp(14px,4vw,19px)}
 </style><script>
+function openTvHelp(message) {
+  const embedded = main.querySelector(".screen48 iframe");
+  tvPanel.querySelector("#tvFeedback46").textContent = message || (embedded
+    ? "For this player, choose Screen Mirroring below. If the player offers its own AirPlay control, you can use it to send just the video."
+    : "Screen Mirroring shows your entire iPhone screen. Use the test clip to check Screen Mirroring and video AirPlay separately.");
+  if (!tvPanel.open) tvPanel.showModal();
+}
 (function(){
 const artwork46={"The Nut Job|2014":"https://canvas-lb.tubitv.com/opts/B50faicVAbQL9g==/18476d0b-d892-4bfd-a5f0-9bc9e7a6041d/CJgDEMcEOgUxLjEuOQ==","The Addams Family|2019":"https://canvas-lb.tubitv.com/opts/fy_kLXGxs7JVDA==/51e71f57-289d-44d3-ac57-dbf14fb924fa/CJgDEMcEOgUxLjEuOQ==","Open Season 3|2010":"https://canvas-lb.tubitv.com/opts/m6iKHGT81kZc4A==/92032a88-d6b1-47a7-a02c-1f9a6a77547c/CJgDEMcEOgUxLjEuOQ==","16 Wishes|2010":"https://canvas-lb.tubitv.com/opts/xV5iz4MWSnX0MA==/a83560f8-1605-4713-a887-bd33b261f5ac/CJgDEMcEOgUxLjEuOQ==","The Addams Family 2|2021":"https://canvas-lb.tubitv.com/opts/JF4QX3PccXgdAg==/e8e0a246-6d9a-4b59-8465-052539445316/CJgDEMcEOgUxLjEuOQ==","The Ant Bully|2006":"https://canvas-lb.tubitv.com/opts/8x8DJpwydqTYuQ==/3ed483ef-7952-4c9f-aa44-09c65c0a19cf/CJgDEMcEOgUxLjEuOQ==","Zoom|2006":"https://canvas-lb.tubitv.com/opts/F-eU2wNbmc7GCg==/bb3c665d-16be-4a16-aa70-0e3df43c55bc/CJgDEMcEOgUxLjEuOQ==","The Dark Crystal|1982":"https://canvas-lb.tubitv.com/opts/5Oy3JHhfxRuoNA==/de9d4a6b-1605-4e92-a8aa-494e0b0ce641/CJgDEMcEOgUxLjEuOQ==","Missing Link|2019":"https://canvas-lb.tubitv.com/opts/geQmXXVzLAaoKA==/05f7a3bb-df81-4e61-bab4-273fc4a278e4/CJgDEMcEOgUxLjEuOQ==","Igor|2008":"https://canvas-lb.tubitv.com/opts/EgWuKCaWwEJcMg==/06648237-97d7-4328-8d40-f3efb9e25c30/CJgDEMcEOgUxLjEuOQ==","The Secret of NIMH|1982":"https://canvas-lb.tubitv.com/opts/ISktOqf1x3h4Iw==/189f2e72-2eaf-4937-baeb-4c31a3b1b399/CJgDEMcEOgUxLjEuOQ==","The Last Unicorn|1982":"https://canvas-lb.tubitv.com/opts/Qj8rKUulFYqIgA==/d0a95ebf-41cc-4f96-899e-397012b801cb/CJgDEMcEOgUxLjEuOQ==","The Pirates! Band of Misfits|2012":"https://canvas-lb.tubitv.com/opts/vrnCttiJTm7_AQ==/83fe32e4-40c5-4db9-ad35-deffb572cb2a/CJgDEMcEOgUxLjEuOQ==","The Pink Panther 2|2009":"https://canvas-lb.tubitv.com/opts/b8kv1nnjHOQ37w==/758b7918-56e1-42fa-8090-e165f702a326/CJgDEMcEOgUxLjEuOQ==","Kong: Skull Island|2017":"https://canvas-lb.tubitv.com/opts/hOWcYMwfpPU4nw==/95f89a20-0c95-47e2-98e9-130f874e65b1/CJgDEMcEOgUxLjEuOQ==","Borderlands|2024":"https://canvas-lb.tubitv.com/opts/cC0QgHY4tnGgKg==/b2c32831-d0c3-4f99-b55c-56efddbaa977/CJgDEMcEOgUxLjEuOQ==","Mr. Deeds|2002":"https://canvas-lb.tubitv.com/opts/wXcCJiItXTiAGw==/9eacd04d-b207-455c-8929-480b3cdc87a4/CJgDEMcEOgUxLjEuOQ=="};
 const getPrior=getArt;
 getArt=function(d){if(!d)return Promise.resolve(null);const fixed=artwork46[d[0]+"|"+d[2]]||d[7];if(fixed&&/^https:\/\//.test(fixed))return Promise.resolve({poster:fixed,credit:"Provider artwork"});return getPrior(d)};
 const symbol='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 5h18v13H13M3 13V5M3 17a4 4 0 0 1 4 4M3 12a9 9 0 0 1 9 9"/><circle cx="3" cy="21" r="1"/></svg>';
-const tv=document.createElement("button");tv.id="tv46";tv.innerHTML=symbol+" TV";tv.setAttribute("aria-label","Watch on TV");tv.onclick=()=>{const direct=main.querySelector(".player48 button[data-direct-airplay]");if(direct){direct.click();return}if(!tvPanel.open)tvPanel.showModal()};const bar=document.getElementById("streamBackBar");bar.append(tv);
-tvPanel.innerHTML='<h2>Watch on TV</h2><p><a href="./airplay-test.html">Test AirPlay with a short clip</a></p><button id="air46" style="width:100%;margin:8px 0">AirPlay current video</button><h3>Mirror your iPhone screen</h3><p>Start Screen Mirroring from Control Center. Safari’s AirPlay picker sends video for supported players.</p><ol style="padding-left:20px;line-height:1.6"><li>Connect your TV and iPhone to the same Wi-Fi.</li><li>On Roku, enable Apple AirPlay in Settings.</li><li>Swipe down from the top-right corner of your iPhone to open Control Center.</li><li>Tap Screen Mirroring (two overlapping rectangles), then select your TV.</li></ol><p id="tvFeedback46" class="muted">Start the video before choosing a TV. For an embedded video, use its own TV control if available, or use Screen Mirroring.</p><button id="close46" style="width:100%">Done</button>';
-tvPanel.querySelector("#close46").onclick=()=>tvPanel.close();
-tvPanel.querySelector("#air46").onclick=()=>{const v=main.querySelector("video");if(v&&typeof v.webkitShowPlaybackTargetPicker==="function"){tvPanel.close();v.webkitShowPlaybackTargetPicker()}else if(v?.remote?.prompt){v.remote.prompt().catch(()=>tvPanel.querySelector("#tvFeedback46").textContent="Use Control Center → Screen Mirroring instead.")}else tvPanel.querySelector("#tvFeedback46").textContent="AirPlay is unavailable for the current player. Try the test clip above, or use Screen Mirroring for this title."};
-const oldDetail46=detail;detail=function(i){oldDetail46(i);const hero=main.querySelector(".hero");if(hero){const b=document.createElement("button");b.id="tvDetail46";b.innerHTML=symbol+" Watch on TV";b.onclick=()=>{if(!tvPanel.open)tvPanel.showModal()};hero.append(b)}};
+const tv = document.createElement("button");
+tv.id = "tv46";
+tv.innerHTML = symbol + " TV";
+tv.setAttribute("aria-label", "Watch on TV");
+tv.onclick = () => {
+  const direct = main.querySelector(".player48 button[data-direct-airplay]");
+  if (direct) direct.click();
+  else openTvHelp();
+};
+document.getElementById("streamBackBar").append(tv);
+
+tvPanel.setAttribute("aria-labelledby", "tvHeading");
+tvPanel.innerHTML = `
+  <h2 id="tvHeading">Watch on TV</h2>
+  <p id="tvFeedback46" role="status"></p>
+  <h3>Screen Mirroring</h3>
+  <ol>
+    <li>Connect your iPhone and Apple TV or compatible Roku to the same Wi-Fi. Enable AirPlay in your TV device’s settings.</li>
+    <li>On iPhone, swipe down from the top-right to open Control Center.</li>
+    <li>Tap Screen Mirroring (two overlapping rectangles), choose your TV, and return here.</li>
+  </ol>
+  <p><a href="./airplay-test.html">Test the connection with a short clip</a></p>
+  <button id="close46" style="width:100%">Done</button>`;
+tvPanel.querySelector("#close46").onclick = () => tvPanel.close();
 const oldTile46=tile;tile=function(d){let html=oldTile46(d);const fixed=artwork46[d[0]+"|"+d[2]]||d[7];if(fixed&&/^https:\/\//.test(fixed)){html=html.replace(/<img[^>]*data-art-id[^>]*>/,'<img class="poster46" alt="" src="'+esc(fixed)+'" loading="lazy" decoding="async" onerror="this.remove()">')}return html};
 const before46=render;render=function(){before46();bar.append(tv);for(const img of main.querySelectorAll("img[data-art-id]")){if(img.complete&&img.naturalWidth)img.classList.add("ready")}};
 })();
@@ -362,20 +388,25 @@ if (description) {
 const actions=document.createElement("div");actions.className="actions48";const tv=document.createElement("button");tv.textContent = nativeUrl(d) ? "AirPlay" : "Watch on TV";
 if (nativeUrl(d)) tv.dataset.directAirplay = "true";
 tv.onclick = () => {
-  if (nativeUrl(d)) {
-    if (window.streamOneAccounts && !window.streamOneAccounts.canPlay()) return;
-    const video = showNativeVideo();
-    if (typeof video.webkitShowPlaybackTargetPicker === "function") {
-      try {
-        video.webkitShowPlaybackTargetPicker();
-        if (video.webkitCurrentPlaybackTargetIsWireless && video.paused) startNativeVideo(video);
-        return;
-      } catch {
-        status.textContent = "Could not open AirPlay. Try the video’s AirPlay control.";
-      }
-    }
+  if (!nativeUrl(d)) {
+    openTvHelp();
+    return;
   }
-  if (!tvPanel.open) tvPanel.showModal();
+  if (window.streamOneAccounts && !window.streamOneAccounts.canPlay()) return;
+
+  const video = showNativeVideo();
+  const fallback = () => openTvHelp("Video AirPlay is unavailable here. Try Screen Mirroring or test the connection below.");
+  try {
+    if (typeof video.webkitShowPlaybackTargetPicker === "function") {
+      video.webkitShowPlaybackTargetPicker();
+    } else if (typeof video.remote?.prompt === "function") {
+      video.remote.prompt().catch(fallback);
+    } else {
+      fallback();
+    }
+  } catch {
+    fallback();
+  }
 };
 const save=document.createElement("button");function label(){save.textContent=watch.includes(i)?"✓ My List":"+ My List"}label();save.onclick=()=>{watch=watch.includes(i)?watch.filter(x=>x!==i):[...watch,i];try{localStorage.setItem("streamone-filtered-v2",JSON.stringify(watch))}catch(e){}label()};actions.append(tv,save);panel.append(actions);const status=document.createElement("p");status.className="status48";status.setAttribute("role","status");panel.append(status);
 function playYoutube(id, playlist = false) {
@@ -413,7 +444,7 @@ const episodes=(episodeMap.get(d)?.episodes||[]).filter(e=>e.url || validId(e.id
 function showNativeVideo(url) {
   const current = screen.querySelector("video");
   const source = url || current?.src || nativeUrl(d);
-  if (current?.src === source) return current;
+  if (current && current.src === source) return current;
   if (current) current.pause();
 
   const video = document.createElement("video");
@@ -1004,7 +1035,7 @@ for (const source of [
   }
 }
 </script><style>#streamBackBar #streamVersion34{display:inline!important;margin-left:auto;color:#ddd;font-size:11px;white-space:nowrap}#streamBackBar #refresh34{font-size:12px;color:white;background:#292929;padding:5px 8px}#streamBackBar #streamVersion34[data-failed="true"]{color:#ffb4b4}</style><script>
-(function(){const bar=document.getElementById("streamBackBar");if(!bar)return;const status=document.createElement("span");status.id="streamVersion34";status.textContent="v79";bar.append(status);const b=document.createElement("button");b.id="refresh34";b.textContent="Update ↻";b.onclick=()=>{const url=new URL(location.href);url.searchParams.set("refresh",Date.now().toString());location.replace(url.href)};bar.append(b);try{render();status.textContent="v79 · Ready"}catch(e){status.textContent="v79 · Error";status.dataset.failed="true";console.error(e)}window.addEventListener("error",e=>{if(e.error){status.textContent="v79 · Error";status.dataset.failed="true"}});releaseLabel.textContent="Version 79";document.querySelector("footer").firstChild.textContent="Stream One · Version 79 · Play inside Stream One."})();
+(function(){const bar=document.getElementById("streamBackBar");if(!bar)return;const status=document.createElement("span");status.id="streamVersion34";status.textContent="v80";bar.append(status);const b=document.createElement("button");b.id="refresh34";b.textContent="Update ↻";b.onclick=()=>{const url=new URL(location.href);url.searchParams.set("refresh",Date.now().toString());location.replace(url.href)};bar.append(b);try{render();status.textContent="v80 · Ready"}catch(e){status.textContent="v80 · Error";status.dataset.failed="true";console.error(e)}window.addEventListener("error",e=>{if(e.error){status.textContent="v80 · Error";status.dataset.failed="true"}});releaseLabel.textContent="Version 80";document.querySelector("footer").firstChild.textContent="Stream One · Version 80 · Play inside Stream One."})();
 </script><script>
-(function(){let checking=false;async function check(){if(checking||document.hidden)return;checking=true;try{const u=new URL("./build.json",location.href);u.searchParams.set("t",Date.now());const r=await fetch(u,{cache:"no-store"});if(!r.ok)return;const v=await r.json();if(v.version>79){const b=document.getElementById("refresh34");if(b){b.textContent="Update available";b.style.background="#b20710"}}}catch(e){}finally{checking=false}}document.addEventListener("visibilitychange",check);window.addEventListener("pageshow",check);check()})();
+(function(){let checking=false;async function check(){if(checking||document.hidden)return;checking=true;try{const u=new URL("./build.json",location.href);u.searchParams.set("t",Date.now());const r=await fetch(u,{cache:"no-store"});if(!r.ok)return;const v=await r.json();if(v.version>80){const b=document.getElementById("refresh34");if(b){b.textContent="Update available";b.style.background="#b20710"}}}catch(e){}finally{checking=false}}document.addEventListener("visibilitychange",check);window.addEventListener("pageshow",check);check()})();
 </script><style>#accounts40{display:inline-block!important;margin:6px;font-size:12px;background:#303030}</style><style>#accounts40,#guestMode39{display:none!important}</style></body></html>
